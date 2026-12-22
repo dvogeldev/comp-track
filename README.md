@@ -2,9 +2,9 @@
 
 Working repository for the Clief Notes competition programme: what the past rounds taught, the material those rounds drew on, and the 24-competition curriculum built on top of them.
 
-Everything here is plain Markdown with YAML frontmatter — no binaries, no build step, readable in any editor and greppable with `rg`.
+Almost everything here is plain Markdown with YAML frontmatter, plus one small script that builds the starter ZIPs — no binaries, readable in any editor and greppable with `rg`.
 
-## The three folders
+## The folders
 
 | Folder | What it holds | Read it for |
 |---|---|---|
@@ -12,7 +12,11 @@ Everything here is plain Markdown with YAML frontmatter — no binaries, no buil
 | [`edubaware/`](edubaware/ANALYSIS.md) | All 29 EdubaWare classroom posts, plus an analysis of EdubaWare against ICM | The product the competitions are run in, and the vocabulary the briefs assume |
 | [`curricula/`](curricula/README.md) | The next 24 competitions in three tracks (C01–C24), with schedule, judging standard and host notes | What gets run next, in what order, judged how |
 
-They form one line of reasoning rather than three archives:
+Three folders support each round: [`announcements/`](announcements/) holds the post that opens it, [`starters/`](starters/README.md) builds the ZIP entrants download, and [`judges/`](judges/README.md) holds the rubrics and planted faults, which entrants must not see.
+
+Hosts start with [`docs/RUNNING-A-ROUND.md`](docs/RUNNING-A-ROUND.md), the steps for one competition. [`docs/DECISIONS.md`](docs/DECISIONS.md) records what is settled, proposed and still open.
+
+The first three form one line of reasoning rather than three archives:
 
 ```
 comps/        what 11 rounds already proved
@@ -24,9 +28,9 @@ curricula/    24 rounds designed to test what is still unproven
 
 ## Where the curriculum comes from
 
-`curricula/README.md` is the competitor's guide; `curricula/HOSTS.md` is the organiser's overview; `curricula/SCHEDULE-AND-JUDGING.md` fixes cadence, judging and planted traps.
+`curricula/README.md` is the competitor's guide; `curricula/HOSTS.md` is the organiser's overview; `curricula/SCHEDULE-AND-JUDGING.md` fixes cadence and judging; `curricula/SKILLS-MAP.md` lists the skill each round teaches.
 
-- **24 competitions, one every two weeks** — about eleven months, Premium and VIP, same shape as COMP #8–#18.
+- **24 competitions, two a month through 2027** — one week to build, one to judge, solo entries, Premium and VIP, same shape as COMP #8–#18.
 - **Three tracks of eight**, each starting from the folder the previous track produced: *The Folder* (C01–C08, enforce → refuse), *The Room* (C09–C16, hand over → trace), *The Witness* (C17–C24, survive → fit → prove).
 - **Additive by design**: every round adds one specialist to the entrant's practice and at least one reusable check to their kit. Skipping a round costs a later one.
 - **Every concept is inherited, not invented.** Each rule in the curriculum table traces to a specific round or EdubaWare use case — "a must in code" from COMP 08, "the model labels, a script computes" from the warranty room, "the witness" from the stranger test.
@@ -48,4 +52,4 @@ curricula/    24 rounds designed to test what is still unproven
 
 ## Status
 
-Captures complete for COMP #8–#18 and the EdubaWare classroom. The 24-round curriculum is designed but not yet run: C01 has not opened, and `SCHEDULE-AND-JUDGING.md` leaves week numbers relative until a start date is fixed.
+Captures complete for COMP #8–#18 and the EdubaWare classroom. All 24 rounds have a brief, a rubric, an announcement and a starter ZIP. Nothing has been tested inside EdubaWare yet. The 24-round curriculum is designed but not yet run: C01 opens on Wednesday, January 6, 2027. All dates are in `SCHEDULE-AND-JUDGING.md`.
