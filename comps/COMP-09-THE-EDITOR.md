@@ -1,5 +1,6 @@
 ---
-title: 📦 COMP #9: THE EDITOR
+title: "📦 COMP #9: THE EDITOR"
+description: "Judging write-up, named builds, feedback-file format"
 comp: 9
 lesson_id: 54d9b2bfc82a485791b785ec47ee5c03
 url: https://www.skool.com/cliefnotes/classroom/7634b927?md=54d9b2bfc82a485791b785ec47ee5c03

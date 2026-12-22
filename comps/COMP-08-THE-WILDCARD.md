@@ -1,5 +1,6 @@
 ---
-title: 📦 COMP #8: THE WILDCARD
+title: "📦 COMP #8: THE WILDCARD"
+description: "Judging method, field lessons, 32-build roster"
 comp: 8
 lesson_id: 3687d4e0cc8b4195a3f465785e278bc3
 url: https://www.skool.com/cliefnotes/classroom/7634b927?md=3687d4e0cc8b4195a3f465785e278bc3

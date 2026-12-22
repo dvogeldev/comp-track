@@ -1,5 +1,6 @@
 ---
-title: 📦 COMP #17: THE ONBOARDER
+title: "📦 COMP #17: THE ONBOARDER"
+description: "Judging write-up, session-based read, field lessons"
 comp: 17
 lesson_id: 3eac600a6a13403ea04e9a6f4be1685b
 url: https://www.skool.com/cliefnotes/classroom/7634b927?md=3eac600a6a13403ea04e9a6f4be1685b

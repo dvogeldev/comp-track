@@ -1,5 +1,6 @@
 ---
-title: 📦 COMP #14: THE CONTROL
+title: "📦 COMP #14: THE CONTROL"
+description: "Results: 11 entries, both arms re-run, planted question"
 comp: 14
 lesson_id: c74d52a50bef45d08b5a3e68954c9e02
 url: https://www.skool.com/cliefnotes/classroom/7634b927?md=c74d52a50bef45d08b5a3e68954c9e02

@@ -1,5 +1,6 @@
 ---
-title: 📦 COMP #15: THE REBUILD
+title: "📦 COMP #15: THE REBUILD"
+description: "Judging write-up, named builds, feedback format"
 comp: 15
 lesson_id: 2b3ccc0b73c243b7b6137993f6b60da3
 url: https://www.skool.com/cliefnotes/classroom/7634b927?md=2b3ccc0b73c243b7b6137993f6b60da3

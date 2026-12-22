@@ -1,5 +1,6 @@
 ---
-title: 📦 COMP #12: THE AUDITOR
+title: "📦 COMP #12: THE AUDITOR"
+description: "Winner, three judges, the one rule that decided it"
 comp: 12
 lesson_id: b3e69c97b0454fa19a133e9388a02fe2
 url: https://www.skool.com/cliefnotes/classroom/7634b927?md=b3e69c97b0454fa19a133e9388a02fe2
