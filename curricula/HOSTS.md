@@ -5,7 +5,7 @@ sources: edubaware/ (guides, use cases, games), comps/ (COMP 08–18)
 
 # Judgment Engineering — 24 competitions in three curricula
 
-Three tracks of eight. Each track takes the previous track's finished folder as its starting material, so the 24 competitions are one ladder, not three separate courses. The competitor-facing guide is [README.md](README.md).
+Three tracks of eight. Each track takes the previous track's finished folder as its starting material, so the 24 competitions are one ladder, not three separate courses. The competitor-facing guide is [README.md](README.md). What each round teaches is in [SKILLS-MAP.md](SKILLS-MAP.md) (draft).
 
 | Track | Name | Competitions | Question it answers | Ladder rung |
 |---|---|---|---|---|
