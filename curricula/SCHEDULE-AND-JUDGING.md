@@ -35,7 +35,7 @@ Plus, as before:
 - Three judges, each with an isolated pile, then a panel. Nobody reads another judge's folder until the shortlists are signed.
 - A feedback file for every entrant: the read, one push, and worth-a-look links. Feedback is written after the panel, not before.
 - **Placement and reasons only, no scores published.** Scores start arithmetic arguments, not judgement arguments.
-- **The brief's published question is the rubric.** The judging rubric may not be changed after close. If the rubric drifts, the round says so, as COMP 10 did.
+- **The brief's published question is the rubric.** Each brief publishes the four things that carry the weight and their points. The [rubric](../judges/README.md) scores exactly those, and may not be changed after close. If the rubric drifts, the round says so, as COMP 10 did.
 
 Prize: set per round by the host. Earlier rounds used $500 (COMP 12) and $1,000 in credits (COMP 14, 16). Keep the top prize at or above that level for the Track capstones (C08, C16, C24).
 

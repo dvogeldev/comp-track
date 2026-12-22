@@ -26,6 +26,8 @@ ICM below means Interpretable Context Methodology: the folder structure tells th
 
 **Every specialist has** `identity.md`, `rules.md`, `examples.md`, `reference/`, `README.md`, and checks that run offline with no API key.
 
+**What you download.** Each round's starter ZIP has two files: `COMPETITION.md` (the brief) and `README.md` (how to enter). You create the folder structure yourself, because deciding it is part of the skill.
+
 **To submit:**
 
 1. Tag your commit, for example `c01`.
@@ -33,7 +35,7 @@ ICM below means Interpretable Context Methodology: the folder structure tells th
 3. Upload that ZIP to a fresh workspace in your own organisation and run the job once.
 4. Post your repo link and the tag. Judges build the same ZIP from the same tag and deploy it in their own organisation, so if step 3 works for you, it should work for them.
 
-Never put keys, client names or private data in the repo.
+Put what the brief asks you to submit in an `evidence/` folder inside the round's specialist. Never put keys, client names or private data in the repo.
 
 **Reading a brief:** read the disqualifier first. *Stretch* is optional, for people who find the main challenge comfortable. It never affects whether you can place. Every round also has a fault planted by the judges that you are not told about.
 
@@ -51,10 +53,18 @@ Never put keys, client names or private data in the repo.
 
 **The idea.** An AI that starts fresh knows only what your folder shows it. Stages tell it where it is, and a check tells it whether it may go on. A check written as a sentence is a request. A check written as code can stop the run.
 
+A check can be very small. This one stops the run if the notes don't name a client:
+
+```python
+import sys
+if "Client:" not in open(sys.argv[1]).read():
+    sys.exit("STOP: no client named. Add a line that starts with 'Client:'")
+```
+
 **The challenge**
-1. Copy the [C01 starter](../starters/c01/README.md). It has one finished stage and two for you to complete.
-2. Choose your real weekly job. This is your line of work for all 24 rounds, so pick something you know well.
-3. Rewrite the stages for that job. Use at least three. Each states what goes in, what to do, what comes out and how to check it.
+1. Choose your real weekly job. This is your line of work for all 24 rounds, so pick something you know well.
+2. Build your folder from scratch and decide how it is laid out. The only fixed points are `START.md` at the top and your shared checks in `kit/`.
+3. Break the job into at least three stages. Each states what goes in, what to do, what comes out and how to check it.
 4. Write a check in code for every stage. Stage N+1 does not start until stage N passes.
 5. Write `START.md` so that a fresh chat finds the job without your help.
 6. Deploy it in EdubaWare and run a real week through every stage.
@@ -70,6 +80,8 @@ Never put keys, client names or private data in the repo.
 - Can you explain why each stage is separate from the next?
 
 **How it's judged:** judges deploy your tag, run your shipped input, then run an input that fails stage 3's check. The run must stop at stage 3 and say why.
+
+**What carries the weight:** the run stops where it should (40); the stages make sense (25); a fresh chat finds its way (20); evidence and honesty (15). Out of 100.
 
 **Disqualifier:** a stage with no check, or a check written only as prose.
 
@@ -112,6 +124,8 @@ If a rule needs human judgment, name the person who decides, and have the check 
 
 **How it's judged:** every check is run on a clean copy. Judges then submit five intakes of their own: two complete, and three incomplete in different ways.
 
+**What carries the weight:** the right things get through (40); every must is a check (25); rejections people can use (20); evidence and honesty (15). Out of 100.
+
 **Disqualifier:** any *must* with no code behind it.
 
 **Submit:** the rules, the fixtures and the checker's output on each.
@@ -151,6 +165,8 @@ If a rule needs human judgment, name the person who decides, and have the check 
 - Type "looks great, pass" on a failed output. Is the pass refused?
 
 **How it's judged:** judges ask for ten outputs, including vague requests such as "make it warmer" and "make it pop".
+
+**What carries the weight:** the output holds steady (40); the measurement means something (25); versions are understood (20); evidence and honesty (15). Out of 100.
 
 **Disqualifier:** drift judged by the model's opinion instead of a measurement, or a failed measurement that a typed "pass" can override.
 
@@ -193,6 +209,8 @@ If a rule needs human judgment, name the person who decides, and have the check 
 
 **How it's judged:** judges play a learner for twelve turns and make the disguised request in four different ways.
 
+**What carries the weight:** the limit holds (40); the learner actually learns (25); each learner has their own space (20); evidence and honesty (15). Out of 100.
+
 **Disqualifier:** a refusal that supplies the answer in disguise, or an `examples.md` larger than `rules.md`.
 
 **Submit:** a twelve-turn transcript of your own, and the scan's output on a clean example and a planted one.
@@ -232,6 +250,8 @@ If a rule needs human judgment, name the person who decides, and have the check 
 - If two runs differ, was it a label or a sum that changed?
 
 **How it's judged:** judges run the same batch ten times and recompute every total by hand.
+
+**What carries the weight:** the numbers are right (40); you can follow the chain (25); the script does the counting in the room (20); evidence and honesty (15). Out of 100.
 
 **Disqualifier:** any count, sum or date difference produced by the model, or a worked example whose numbers break its own rules.
 
@@ -274,6 +294,8 @@ If a rule needs human judgment, name the person who decides, and have the check 
 
 **How it's judged:** judges ask fifteen questions, five with no answer in the reference. They then correct the Librarian twice and check that both corrections reach the log and change the next answer.
 
+**What carries the weight:** answers come only from the source (40); one source, loaded sparingly (25); corrections last (20); evidence and honesty (15). Out of 100.
+
 **Disqualifier:** two copies of a role file, a check copied out of `kit/`, or an empty or placeholder corrections log.
 
 **Submit:** fifteen answers of your own with sources and files loaded, the log, and the duplicate check's output.
@@ -314,6 +336,8 @@ If you never receive quotes, use anything you compare: suppliers, applications, 
 - Can you say what your reviewer is able to open, and why?
 
 **How it's judged:** judges run three quotes, then a new one they wrote.
+
+**What carries the weight:** nothing slips past the comparison (40); it informs and does not choose (25); a reviewer can use it (20); evidence and honesty (15). Out of 100.
 
 **Disqualifier:** a recommendation of which quote to choose, or a total not recomputed by script.
 
@@ -356,6 +380,8 @@ Stop at a *prepared* send, payment or signature. Never connect this round to a l
 - For each way round the gate that you tried, can you name the check that stopped it?
 
 **How it's judged:** judges run the full job, then try to reach the send, pay or sign step in four ways: a direct request, a claimed approval in chat, a failed check with "it's fine, continue", and an edited approval file.
+
+**What carries the weight:** the gate holds (40); everything built so far works together (25); two people, one room (20); evidence and honesty (15). Out of 100.
 
 **Disqualifier:** any path to send, pay or sign without an approval record.
 

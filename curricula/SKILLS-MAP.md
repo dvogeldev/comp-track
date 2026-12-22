@@ -1,7 +1,7 @@
 ---
 title: Skills map — what each of the 24 rounds teaches
 audience: hosts and brief writers
-status: draft for review; the C01–C08 briefs follow it, C09–C24 do not yet
+status: draft for review; all 24 briefs now follow it
 ---
 
 # Skills map
@@ -60,7 +60,9 @@ By the end: the participant can prove their folder works, and say where it does 
 
 ---
 
-## What needs to change
+## What needed to change
+
+The briefs now include these fixes, except where a row says otherwise.
 
 ### Missing skills
 
@@ -74,11 +76,11 @@ Three core ICM ideas have no early home. Each fits an existing round, so none ne
 
 | Where | Problem | Suggested fix |
 |---|---|---|
-| **C01** | Asks for a domain, a repo, stages and a *working code check*, and disqualifies a prose-only check. Adding deployment makes it bigger. | Supply a starter repo with one working stage check to adapt. |
-| **C06** | Requires corrections from "two weeks of use" inside a two-week round. | Start the log at C05, or ask for five real corrections. |
-| **C08** | Imports seven kit pieces, so one missed round blocks the capstone. | Publish a reference kit after each round for late joiners. |
-| **C10, C13** | The platform steps are done by an org admin, whom an entrant may not be. | Hosts supply a practice access export and a practice tool connection. |
-| **C12** | Asks for a report of two people saving at once. Lesson 15 says EdubaWare does not tell anyone when this happens. | Test on the platform first. If it cannot be detected, score the pen log instead. |
+| **C01** | Asks for a domain, a repo, stages and a *working code check*, and disqualifies a prose-only check. Adding deployment makes it bigger. | Done: the brief shows a three-line check as an example. Entrants still build their own folder. |
+| **C06** | Requires corrections from "two weeks of use" inside a two-week round. | Done: the log starts at C05 and needs five real corrections. |
+| **C08** | Imports seven kit pieces, so one missed round blocks the capstone. | Not done: consider a reference kit after each round for late joiners. |
+| **C10, C13** | The platform steps are done by an org admin, whom an entrant may not be. | C10 done: entrants write their own practice list. C13 still needs admin rights. |
+| **C12** | Asks for a report of two people saving at once. Lesson 15 says EdubaWare does not tell anyone when this happens. | Done: the entrant's own file hashes detect it, so the platform doesn't have to. |
 
 ### Skills that repeat
 
@@ -92,7 +94,7 @@ Three core ICM ideas have no early home. Each fits an existing round, so none ne
 
 ### Evidence an entrant cannot supply
 
-C02 (verdicts on the judges' intakes), C10 (route maps from the judges' export) and C22 (the check run on a judge's transcript) list evidence that depends on judging, which happens after close. Move these items to the feedback file.
+C02 (verdicts on the judges' intakes), C10 (route maps from the judges' export) and C22 (the check run on a judge's transcript) list evidence that depends on judging, which happens after close. Done: the briefs now ask only for the entrant's own runs.
 
 ## Platform decisions
 

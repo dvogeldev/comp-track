@@ -2,7 +2,7 @@
 
 Working repository for the Clief Notes competition programme: what the past rounds taught, the material those rounds drew on, and the 24-competition curriculum built on top of them.
 
-Almost everything here is plain Markdown with YAML frontmatter, plus the starter's small Python checks — no binaries, no build step, readable in any editor and greppable with `rg`.
+Almost everything here is plain Markdown with YAML frontmatter, plus one small script that builds the starter ZIPs — no binaries, readable in any editor and greppable with `rg`.
 
 ## The folders
 
@@ -12,7 +12,7 @@ Almost everything here is plain Markdown with YAML frontmatter, plus the starter
 | [`edubaware/`](edubaware/ANALYSIS.md) | All 29 EdubaWare classroom posts, plus an analysis of EdubaWare against ICM | The product the competitions are run in, and the vocabulary the briefs assume |
 | [`curricula/`](curricula/README.md) | The next 24 competitions in three tracks (C01–C24), with schedule, judging standard and host notes | What gets run next, in what order, judged how |
 
-Two folders support the curriculum: [`starters/`](starters/c01/README.md) holds what entrants copy, and [`judges/`](judges/TRAPS.md) holds the planted traps, which entrants must not see.
+Three folders support each round: [`announcements/`](announcements/) holds the post that opens it, [`starters/`](starters/README.md) builds the ZIP entrants download, and [`judges/`](judges/README.md) holds the rubrics and planted faults, which entrants must not see.
 
 The first three form one line of reasoning rather than three archives:
 

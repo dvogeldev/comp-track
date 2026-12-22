@@ -55,8 +55,8 @@ my-practice/
 │   ├─ approval/           C08  approval record and blocking gate
 │   ├─ ...                 one or more additions every round
 ├─ specialists/
-│   ├─ c01-apprentice/
-│   ├─ c02-gatekeeper/
+│   ├─ c01-the-apprentice/
+│   ├─ c02-the-gatekeeper/
 │   └─ ...                 one folder per round
 ├─ state/
 │   ├─ now.md              from C01
@@ -69,7 +69,7 @@ my-practice/
 
 **The rule that makes it additive:** when a later specialist needs a check you already built, it imports it from `kit/`. If you copy it into the specialist instead, you have two canonical copies, and from C06 onward that is a disqualifier.
 
-**The same repo is your EdubaWare template.** You upload it to your own organisation as a new version each round. Start from the [C01 starter](../starters/c01/README.md).
+**The same repo is your EdubaWare template.** You upload it to your own organisation as a new version each round. Each round's starter ZIP holds only the competition and a README. You create the folders yourself.
 
 You submit a repo link and a tag. Judges build the ZIP from that tag and run it in their own organisation.
 
@@ -79,7 +79,7 @@ The same steps every round.
 
 | When | Step |
 |---|---|
-| Day 1 | Read the brief. Read the **disqualifier** first, then **Builds on**, and check you have what it needs. |
+| Day 1 | Read the brief. Read the **disqualifier** first, then **Imports**, and check you have what it needs. |
 | Day 1–2 | Apply last round's **one push** from your feedback file. Record it in `ledger/pushes.md`. |
 | Day 2–3 | Write your checks and fixtures before the specialist. One broken fixture per rule, one clean fixture that stays quiet. |
 | Day 3–9 | Build the specialist on real inputs from your domain. Promote anything reusable into `kit/`. |
@@ -119,7 +119,7 @@ The same steps every round.
 | C10 | **The Warden:** every route a person has into your workspace | route map from an access export | knowing who can open what |
 | C11 | **The Recorder:** numbered decisions and contradiction checks | `state/decisions.md`, contradiction scan | decisions every chat reads the same |
 | C12 | **The Foreman:** staged teamwork with one pen per file | pen and sign-off logs, collision check | ownership of every file and stage |
-| C13 | **The Connector:** one outside tool behind the boundary | secret scan, known-answer test | tools that can't leak keys or write unasked |
+| C13 | **The Connector:** one outside tool behind the boundary | key scanning in the leak scan, known-answer test | tools that can't leak keys or write unasked |
 | C14 | **The Concierge:** the door, tested on a real stranger | stranger-walk record | a README people can use; rewrite your practice README here |
 | C15 | **The Relief:** hands work to the next shift or chat | `state/next.md`, handoff check | work that survives a change of person |
 | C16 | **The Studio:** a client project, two people, two chats | change-impact list | a shared room running every Track 2 gate together |
@@ -161,6 +161,6 @@ And the skill: **judgment engineering**, turning what you know about your work i
 
 ## 9. If you join late or miss a round
 
-- You can enter any round, but **Builds on** tells you what it needs. Build the missing pieces first, even if you don't submit them.
+- You can enter any round, but **Imports** tells you what it needs. Build the missing pieces first, even if you don't submit them.
 - Each track's capstone (C08, C16, C24) runs every gate in its track. Joining at Track 2 or Track 3 means your entry must already pass the earlier tracks' gates.
 - A missed round can be rebuilt any time and used as your C21 Reviser entry.
