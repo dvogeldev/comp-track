@@ -14,6 +14,8 @@ Almost everything here is plain Markdown with YAML frontmatter, plus one small s
 
 Three folders support each round: [`announcements/`](announcements/) holds the post that opens it, [`starters/`](starters/README.md) builds the ZIP entrants download, and [`judges/`](judges/README.md) holds the rubrics and planted faults, which entrants must not see.
 
+Hosts start with [`docs/RUNNING-A-ROUND.md`](docs/RUNNING-A-ROUND.md), the steps for one competition. [`docs/DECISIONS.md`](docs/DECISIONS.md) records what is settled, proposed and still open.
+
 The first three form one line of reasoning rather than three archives:
 
 ```
@@ -50,4 +52,4 @@ curricula/    24 rounds designed to test what is still unproven
 
 ## Status
 
-Captures complete for COMP #8–#18 and the EdubaWare classroom. The 24-round curriculum is designed but not yet run: C01 opens on Wednesday, January 6, 2027. All dates are in `SCHEDULE-AND-JUDGING.md`.
+Captures complete for COMP #8–#18 and the EdubaWare classroom. All 24 rounds have a brief, a rubric, an announcement and a starter ZIP. Nothing has been tested inside EdubaWare yet. The 24-round curriculum is designed but not yet run: C01 opens on Wednesday, January 6, 2027. All dates are in `SCHEDULE-AND-JUDGING.md`.
