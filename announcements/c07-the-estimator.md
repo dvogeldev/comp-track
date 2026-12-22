@@ -6,16 +6,16 @@ Three quotes arrive and the cheapest one looks good, until you find out what it 
 
 **What you'll learn**
 - 🧠 **ICM:** compare options against a standard without choosing between them.
-- 🖥️ **EdubaWare:** add one reviewer to a workspace and check their role.
+- 🖥️ **EdubaWare:** keep a sensitive workspace private, and check who can open it before anything goes in.
 
 **What you need:** From earlier rounds: `kit/compute/`, `kit/sources/`. Missed one? Build that piece first. You don't have to have entered that round.
 
 **What rules you out:** a recommendation of which quote to choose, or a total not recomputed by script. So does copying a shared check instead of importing it from `kit/`.
 
 **Dates**
-- Opens: [OPEN DATE]
-- Closes: [CLOSE DATE, TIME AND TIME ZONE]
-- Results and your personal feedback: [RESULTS DATE]
+- Opens: Wednesday, April 7, 2027
+- Closes: Wednesday, April 14, 2027, 11:59 PM EDT
+- Results and your personal feedback: Wednesday, April 21, 2027, 11:59 PM EDT
 
 **Prize:** [PRIZE]
 
@@ -25,6 +25,6 @@ Three quotes arrive and the cheapest one looks good, until you find out what it 
 3. Build it, run it in your own EdubaWare, and tag your commit `c07`.
 4. Post your repo link and tag in the comments before the close.
 
-Open to Premium and VIP members. Everyone who enters gets a feedback file, whether or not they place.
+Open to Premium and VIP members. You enter alone, and you can do every part of it alone. Everyone who enters gets a feedback file, whether or not they place.
 
 What will yours be for? Tell us your line of work in the comments. 👇

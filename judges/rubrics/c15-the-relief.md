@@ -7,11 +7,11 @@ audience: judges only
 
 **Do not share with entrants.** Read [how to use the rubrics](../README.md) first.
 
-**The job:** a specialist that hands a job from one shift, person or chat to the next without losing anything.
+**The job:** a specialist that hands a job from one shift or chat to the next without losing anything.
 
 **Skills being tested**
 - **ICM:** hand over state through files, not chat history.
-- **EdubaWare:** guide a colleague live with **Follow**, then hand the job to a fresh chat.
+- **EdubaWare:** hand a job to a fresh chat on the same workbench, and to a new workbench that has only the files.
 
 ## 1. Check for disqualifiers
 
@@ -33,7 +33,7 @@ Any one of these means the entry is not placed. It still gets a full feedback fi
 |---|---|---|---|---|
 | **Nothing is lost** | 40 | **32–40:** Every open item survives all three handoffs, and nothing settled is asked again. | **16–31:** Every item survives, but one loses its owner or its context. | **0–15:** The new chat needs a hint to find an item. |
 | **The files carry the state** | 25 | **20–25:** Open items, owners, waiting questions and settled matters are each clear, and a check enforces it. | **10–19:** The state is complete, but it is written as a long story. | **0–9:** It relies on someone remembering to update it. |
-| **A person took over** | 20 | **16–20:** A colleague was guided with Follow, then carried on alone, and their notes led to a change. | **8–15:** A colleague took over, but no change came of it. | **0–7:** Only AI chats were used. |
+| **Both handoffs work in the room** | 20 | **16–20:** The job continues in a fresh chat and in a new workspace, and the difference between the two led to a change. | **8–15:** Both work, but nothing was learned from comparing them. | **0–7:** Only one handoff was made, or the new workspace needed files added by hand. |
 | **Evidence and honesty** | 15 | **12–15:** Real runs that a judge can repeat, failures included, and a clear statement of what the entry can't do. | **6–11:** The evidence is real, but part of it can't be repeated or the failures are missing. | **0–5:** Descriptions of runs, or a claim that the evidence contradicts. |
 
 **If the planted fault was missed,** *Nothing is lost* can score 31 at most.
@@ -55,6 +55,6 @@ Hand off in the middle of a stage. The better entry says exactly what is half do
 |---|---|
 | Nothing is lost | /40 |
 | The files carry the state | /25 |
-| A person took over | /20 |
+| Both handoffs work in the room | /20 |
 | Evidence and honesty | /15 |
 | **Total** (not published) | /100 |

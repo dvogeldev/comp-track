@@ -10,7 +10,7 @@ Three tracks of eight. Each track takes the previous track's finished folder as 
 | Track | Name | Competitions | Question it answers | Ladder rung |
 |---|---|---|---|---|
 | 1 | [The Folder](curriculum-1-the-folder.md) | C01–C08 | Can one person's judgment live in a folder, and does it enforce what it says? | enforce → refuse |
-| 2 | [The Room](curriculum-2-the-room.md) | C09–C16 | When several people share one folder, who changes what, and can a stranger open it? | hand over → trace |
+| 2 | [The Room](curriculum-2-the-room.md) | C09–C16 | When several roles share one folder, who changes what, and can a stranger open it? | hand over → trace |
 | 3 | [The Witness](curriculum-3-the-witness.md) | C17–C24 | Can strangers, documents, cold runs and hostile people confirm the folder works? | survive → fit → prove |
 
 ## How each competition is built
@@ -46,7 +46,7 @@ Taken from what the comps and EdubaWare findings name as failures:
 
 ## Cadence and intensity
 
-Competitions run **every two weeks** (24 competitions over about 48 weeks). Each one is judged the way COMP 08–18 were: pinned clones, judging inside the folder, executed checkers, a planted trap the entrant never sees, and a named disqualifier stated in the brief. Full schedule, judging standard, and the disqualifier for all 24 are in [SCHEDULE-AND-JUDGING.md](SCHEDULE-AND-JUDGING.md). Each round also has a [rubric](../judges/README.md) for judges, an [announcement](../announcements/) to post, and a [starter ZIP](../starters/README.md) to attach.
+Two competitions run each month of 2027. Each has **one week to build and one week to judge**, always Wednesday to Wednesday. Entries are solo. Each one is judged the way COMP 08–18 were: pinned clones, judging inside the folder, executed checkers, a planted trap the entrant never sees, and a named disqualifier stated in the brief. Full schedule, judging standard, and the disqualifier for all 24 are in [SCHEDULE-AND-JUDGING.md](SCHEDULE-AND-JUDGING.md). Each round also has a [rubric](../judges/README.md) for judges, an [announcement](../announcements/) to post, and a [starter ZIP](../starters/README.md) to attach.
 
 ## The 24
 

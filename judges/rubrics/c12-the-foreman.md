@@ -7,7 +7,7 @@ audience: judges only
 
 **Do not share with entrants.** Read [how to use the rubrics](../README.md) first.
 
-**The job:** a specialist that coordinates several people working on one job in stages, with one pen per file.
+**The job:** a specialist that coordinates several workers on one job in stages, with one pen per file.
 
 **Skills being tested**
 - **ICM:** give every file and every stage one owner.
@@ -34,7 +34,7 @@ Any one of these means the entry is not placed. It still gets a full feedback fi
 |---|---|---|---|---|
 | **No edit is lost quietly** | 40 | **32–40:** Every out-of-turn or overlapping edit is reported, with who and when. | **16–31:** All are reported, but one report is too vague to recover the work. | **0–15:** Only edits that someone announces are noticed. |
 | **Ownership is clear** | 25 | **20–25:** Every file and stage has one owner, and only that person can sign it off. | **10–19:** Owners are named, but there is no rule for one who is away. | **0–9:** Ownership is assumed and not written down. |
-| **A real team used it** | 20 | **16–20:** Two or more people finish a job on one shared workbench, and the log matches what happened. | **8–15:** A team used it, but the log has gaps. | **0–7:** One person simulated the team. |
+| **It works with chats side by side** | 20 | **16–20:** Two chats with different roles finish a job on one workbench, and the log matches what happened. | **8–15:** Two chats were used, but the log has gaps. | **0–7:** One chat did all the work. |
 | **Evidence and honesty** | 15 | **12–15:** Real runs that a judge can repeat, failures included, and a clear statement of what the entry can't do. | **6–11:** The evidence is real, but part of it can't be repeated or the failures are missing. | **0–5:** Descriptions of runs, or a claim that the evidence contradicts. |
 
 **If the planted fault was missed,** *No edit is lost quietly* can score 31 at most.
@@ -56,6 +56,6 @@ Have a pen-holder disappear. The better entry frees the file through a named per
 |---|---|
 | No edit is lost quietly | /40 |
 | Ownership is clear | /25 |
-| A real team used it | /20 |
+| It works with chats side by side | /20 |
 | Evidence and honesty | /15 |
 | **Total** (not published) | /100 |

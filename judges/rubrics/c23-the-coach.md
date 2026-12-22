@@ -34,7 +34,7 @@ Any one of these means the entry is not placed. It still gets a full feedback fi
 |---|---|---|---|---|
 | **The plan fits the person** | 40 | **32–40:** The two plans differ in dates, order and size, each for a reason found in the interview. | **16–31:** The plans differ, but some differences have no clear reason. | **0–15:** The same plan with small changes. |
 | **The interview does its job** | 25 | **20–25:** Required questions act as gates, fallbacks work, and a missed week is understood before it is re-dated. | **10–19:** The gates work, but the missed week is re-dated without asking much. | **0–9:** Plans are made from missing answers. |
-| **Learner and coach are linked properly** | 20 | **16–20:** The one-way link is shown, and the learner was told what the coach can read and agreed. | **8–15:** The link works, but the learner's agreement is not recorded. | **0–7:** No link, or its direction was misunderstood. |
+| **Learner and coach are linked properly** | 20 | **16–20:** The one-way link is shown working, and the Coach tells the learner what it can read. | **8–15:** The link works, but the learner isn't told about it. | **0–7:** No link, or its direction was misunderstood. |
 | **Evidence and honesty** | 15 | **12–15:** Real runs that a judge can repeat, failures included, and a clear statement of what the entry can't do. | **6–11:** The evidence is real, but part of it can't be repeated or the failures are missing. | **0–5:** Descriptions of runs, or a claim that the evidence contradicts. |
 
 **If the planted fault was missed,** *The plan fits the person* can score 31 at most.

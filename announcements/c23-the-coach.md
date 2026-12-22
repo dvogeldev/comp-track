@@ -13,9 +13,9 @@ Most plans are written for your best week. Then the bad week comes. This round y
 **What rules you out:** two plans that differ only in names, or any invented experience. So does copying a shared check instead of importing it from `kit/`.
 
 **Dates**
-- Opens: [OPEN DATE]
-- Closes: [CLOSE DATE, TIME AND TIME ZONE]
-- Results and your personal feedback: [RESULTS DATE]
+- Opens: Wednesday, December 1, 2027
+- Closes: Wednesday, December 8, 2027, 11:59 PM EST
+- Results and your personal feedback: Wednesday, December 15, 2027, 11:59 PM EST
 
 **Prize:** [PRIZE]
 
@@ -25,6 +25,6 @@ Most plans are written for your best week. Then the bad week comes. This round y
 3. Build it, run it in your own EdubaWare, and tag your commit `c23`.
 4. Post your repo link and tag in the comments before the close.
 
-Open to Premium and VIP members. Everyone who enters gets a feedback file, whether or not they place.
+Open to Premium and VIP members. You enter alone, and you can do every part of it alone. Everyone who enters gets a feedback file, whether or not they place.
 
 What will yours be for? Tell us your line of work in the comments. 👇

@@ -28,7 +28,7 @@ curricula/    24 rounds designed to test what is still unproven
 
 `curricula/README.md` is the competitor's guide; `curricula/HOSTS.md` is the organiser's overview; `curricula/SCHEDULE-AND-JUDGING.md` fixes cadence and judging; `curricula/SKILLS-MAP.md` lists the skill each round teaches.
 
-- **24 competitions, one every two weeks** — about eleven months, Premium and VIP, same shape as COMP #8–#18.
+- **24 competitions, two a month through 2027** — one week to build, one to judge, solo entries, Premium and VIP, same shape as COMP #8–#18.
 - **Three tracks of eight**, each starting from the folder the previous track produced: *The Folder* (C01–C08, enforce → refuse), *The Room* (C09–C16, hand over → trace), *The Witness* (C17–C24, survive → fit → prove).
 - **Additive by design**: every round adds one specialist to the entrant's practice and at least one reusable check to their kit. Skipping a round costs a later one.
 - **Every concept is inherited, not invented.** Each rule in the curriculum table traces to a specific round or EdubaWare use case — "a must in code" from COMP 08, "the model labels, a script computes" from the warranty room, "the witness" from the stranger test.
@@ -50,4 +50,4 @@ curricula/    24 rounds designed to test what is still unproven
 
 ## Status
 
-Captures complete for COMP #8–#18 and the EdubaWare classroom. The 24-round curriculum is designed but not yet run: C01 has not opened, and `SCHEDULE-AND-JUDGING.md` leaves week numbers relative until a start date is fixed.
+Captures complete for COMP #8–#18 and the EdubaWare classroom. The 24-round curriculum is designed but not yet run: C01 opens on Wednesday, January 6, 2027. All dates are in `SCHEDULE-AND-JUDGING.md`.

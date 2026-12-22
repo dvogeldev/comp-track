@@ -1,8 +1,8 @@
 # 📣 Round 12 of 24: THE FOREMAN is open
 
-Two people open the same file and both press save. One of them just lost an hour of work, and nobody was told. This round you coordinate a real team so that every file and every stage has one owner.
+Two chats open the same file and both save it. An hour of work just disappeared, and nobody was told. This round you coordinate several workers on one job, so that every file and every stage has one owner.
 
-**What you'll build:** a specialist that coordinates several people working on one job in stages, with one pen per file.
+**What you'll build:** a specialist that coordinates several workers on one job in stages, with one pen per file.
 
 **What you'll learn**
 - 🧠 **ICM:** give every file and every stage one owner.
@@ -13,9 +13,9 @@ Two people open the same file and both press save. One of them just lost an hour
 **What rules you out:** a lost edit that goes unreported, or a stage that passes without its owner's sign-off. So does copying a shared check instead of importing it from `kit/`.
 
 **Dates**
-- Opens: [OPEN DATE]
-- Closes: [CLOSE DATE, TIME AND TIME ZONE]
-- Results and your personal feedback: [RESULTS DATE]
+- Opens: Wednesday, June 16, 2027
+- Closes: Wednesday, June 23, 2027, 11:59 PM EDT
+- Results and your personal feedback: Wednesday, June 30, 2027, 11:59 PM EDT
 
 **Prize:** [PRIZE]
 
@@ -25,6 +25,6 @@ Two people open the same file and both press save. One of them just lost an hour
 3. Build it, run it in your own EdubaWare, and tag your commit `c12`.
 4. Post your repo link and tag in the comments before the close.
 
-Open to Premium and VIP members. Everyone who enters gets a feedback file, whether or not they place.
+Open to Premium and VIP members. You enter alone, and you can do every part of it alone. Everyone who enters gets a feedback file, whether or not they place.
 
 What will yours be for? Tell us your line of work in the comments. 👇

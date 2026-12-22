@@ -13,9 +13,9 @@ Your AI knows a great deal, and some of it is about your business and wrong. Thi
 **What rules you out:** two copies of a role file, a check copied out of `kit/`, or an empty or placeholder corrections log.
 
 **Dates**
-- Opens: [OPEN DATE]
-- Closes: [CLOSE DATE, TIME AND TIME ZONE]
-- Results and your personal feedback: [RESULTS DATE]
+- Opens: Wednesday, March 17, 2027
+- Closes: Wednesday, March 24, 2027, 11:59 PM EDT
+- Results and your personal feedback: Wednesday, March 31, 2027, 11:59 PM EDT
 
 **Prize:** [PRIZE]
 
@@ -25,6 +25,6 @@ Your AI knows a great deal, and some of it is about your business and wrong. Thi
 3. Build it, run it in your own EdubaWare, and tag your commit `c06`.
 4. Post your repo link and tag in the comments before the close.
 
-Open to Premium and VIP members. Everyone who enters gets a feedback file, whether or not they place.
+Open to Premium and VIP members. You enter alone, and you can do every part of it alone. Everyone who enters gets a feedback file, whether or not they place.
 
 What will yours be for? Tell us your line of work in the comments. 👇

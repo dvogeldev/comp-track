@@ -13,9 +13,9 @@ Somewhere in your ledger is feedback that stung. This round you go back to that 
 **What rules you out:** questions committed after the rebuild started, or "no regressions" with no check behind it. So does copying a shared check instead of importing it from `kit/`.
 
 **Dates**
-- Opens: [OPEN DATE]
-- Closes: [CLOSE DATE, TIME AND TIME ZONE]
-- Results and your personal feedback: [RESULTS DATE]
+- Opens: Wednesday, November 3, 2027
+- Closes: Wednesday, November 10, 2027, 11:59 PM EST
+- Results and your personal feedback: Wednesday, November 17, 2027, 11:59 PM EST
 
 **Prize:** [PRIZE]
 
@@ -25,6 +25,6 @@ Somewhere in your ledger is feedback that stung. This round you go back to that 
 3. Build it, run it in your own EdubaWare, and tag your commit `c21`.
 4. Post your repo link and tag in the comments before the close.
 
-Open to Premium and VIP members. Everyone who enters gets a feedback file, whether or not they place.
+Open to Premium and VIP members. You enter alone, and you can do every part of it alone. Everyone who enters gets a feedback file, whether or not they place.
 
 What will yours be for? Tell us your line of work in the comments. 👇

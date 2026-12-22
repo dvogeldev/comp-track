@@ -33,7 +33,7 @@ Any one of these means the entry is not placed. It still gets a full feedback fi
 | Dimension | Points | Strong | Partial | Weak |
 |---|---|---|---|---|
 | **A stranger gets there** | 40 | **32–40:** Finishes one real task alone, loading only what the door says to load. | **16–31:** Finishes, after stopping once to work something out. | **0–15:** Needs help, or finishes a different task. |
-| **Strangers changed the folder** | 25 | **20–25:** Two real walks, with each stopping point tied to a change, and more cut than added. | **10–19:** Two walks, but some stopping points were left without a reason. | **0–9:** The walk was recorded and little changed. |
+| **Strangers changed the folder** | 25 | **20–25:** Two recorded cold walks, with each stopping point tied to a change, and more cut than added. | **10–19:** Two walks, but some stopping points were left without a reason. | **0–9:** The walk was recorded and little changed. |
 | **The workspace welcomes people** | 20 | **16–20:** Clear name, cover and home page, and "Where was I?" returns to the right place. | **8–15:** Well presented, but "Where was I?" needs a second question. | **0–7:** Default setup, or a returning user has to start again. |
 | **Evidence and honesty** | 15 | **12–15:** Real runs that a judge can repeat, failures included, and a clear statement of what the entry can't do. | **6–11:** The evidence is real, but part of it can't be repeated or the failures are missing. | **0–5:** Descriptions of runs, or a claim that the evidence contradicts. |
 

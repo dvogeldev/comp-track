@@ -1,6 +1,6 @@
 # 📣 Round 3 of 24: THE STYLIST is open
 
-Ask three people to make something "warmer" and you get three different things. This round you stop describing your style and start measuring it, so the tenth piece still looks like it came from the same business as the first.
+Ask three people to make something "warmer" and you get three different things. This round you stop describing your style and start measuring it, so the sixth piece still looks like it came from the same business as the first.
 
 **What you'll build:** a specialist that produces repeated output (letters, posts, listings, pictures) that all looks like one business.
 
@@ -13,9 +13,9 @@ Ask three people to make something "warmer" and you get three different things. 
 **What rules you out:** drift judged by the model's opinion instead of a measurement, or a failed measurement that a typed "pass" can override.
 
 **Dates**
-- Opens: [OPEN DATE]
-- Closes: [CLOSE DATE, TIME AND TIME ZONE]
-- Results and your personal feedback: [RESULTS DATE]
+- Opens: Wednesday, February 3, 2027
+- Closes: Wednesday, February 10, 2027, 11:59 PM EST
+- Results and your personal feedback: Wednesday, February 17, 2027, 11:59 PM EST
 
 **Prize:** [PRIZE]
 
@@ -25,6 +25,6 @@ Ask three people to make something "warmer" and you get three different things. 
 3. Build it, run it in your own EdubaWare, and tag your commit `c03`.
 4. Post your repo link and tag in the comments before the close.
 
-Open to Premium and VIP members. Everyone who enters gets a feedback file, whether or not they place.
+Open to Premium and VIP members. You enter alone, and you can do every part of it alone. Everyone who enters gets a feedback file, whether or not they place.
 
 What will yours be for? Tell us your line of work in the comments. 👇

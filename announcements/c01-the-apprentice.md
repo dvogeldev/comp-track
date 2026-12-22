@@ -13,9 +13,9 @@ You explain the same weekly job to your AI every Monday, and by the next Monday 
 **What rules you out:** a stage with no check, or a check written only as prose.
 
 **Dates**
-- Opens: [OPEN DATE]
-- Closes: [CLOSE DATE, TIME AND TIME ZONE]
-- Results and your personal feedback: [RESULTS DATE]
+- Opens: Wednesday, January 6, 2027
+- Closes: Wednesday, January 13, 2027, 11:59 PM EST
+- Results and your personal feedback: Wednesday, January 20, 2027, 11:59 PM EST
 
 **Prize:** [PRIZE]
 
@@ -25,6 +25,6 @@ You explain the same weekly job to your AI every Monday, and by the next Monday 
 3. Build it, run it in your own EdubaWare, and tag your commit `c01`.
 4. Post your repo link and tag in the comments before the close.
 
-Open to Premium and VIP members. Everyone who enters gets a feedback file, whether or not they place.
+Open to Premium and VIP members. You enter alone, and you can do every part of it alone. Everyone who enters gets a feedback file, whether or not they place.
 
 What will yours be for? Tell us your line of work in the comments. 👇

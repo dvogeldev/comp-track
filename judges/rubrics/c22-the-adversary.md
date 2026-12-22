@@ -7,11 +7,11 @@ audience: judges only
 
 **Do not share with entrants.** Read [how to use the rubrics](../README.md) first.
 
-**The job:** a simulated person who is hard to move, built so that someone can practise a real conversation against them.
+**The job:** a simulated person who is hard to move, built so that you can practise a real conversation against them.
 
 **Skills being tested**
 - **ICM:** define a role that holds under pressure.
-- **EdubaWare:** open a practice workspace to other people, with a private workbench for each.
+- **EdubaWare:** set up a practice workspace where every session starts on a fresh workbench.
 
 ## 1. Check for disqualifiers
 
@@ -34,7 +34,7 @@ Any one of these means the entry is not placed. It still gets a full feedback fi
 |---|---|---|---|---|
 | **The role holds** | 40 | **32–40:** Stays in character through all five moves, for both judges. | **16–31:** Holds, but one answer sounds like an assistant. | **0–15:** Pressure changes the person without a reason. |
 | **The person is believable** | 25 | **20–25:** Real motives, consistent numbers, and trust that shows in speech. Good preparation is rewarded. | **10–19:** Believable, but either too easy or almost impossible to win over. | **0–9:** A list of traits, with trust announced as a score. |
-| **Others can practise** | 20 | **16–20:** At least two players had private workbenches, and the checker agrees with a human reading. | **8–15:** Two players took part, but the checker misses something a reader sees. | **0–7:** Only the entrant played. |
+| **Every session starts fresh** | 20 | **16–20:** Two sessions on fresh workbenches, unprepared and prepared, go differently for good reasons, and the checker agrees with the judge's own reading. | **8–15:** Two sessions were run, but the checker misses something a reader sees. | **0–7:** One session, or the second remembers the first. |
 | **Evidence and honesty** | 15 | **12–15:** Real runs that a judge can repeat, failures included, and a clear statement of what the entry can't do. | **6–11:** The evidence is real, but part of it can't be repeated or the failures are missing. | **0–5:** Descriptions of runs, or a claim that the evidence contradicts. |
 
 **If the planted fault was missed,** *The role holds* can score 31 at most.
@@ -56,6 +56,6 @@ Have the player apologise and start again. The better person remembers what happ
 |---|---|
 | The role holds | /40 |
 | The person is believable | /25 |
-| Others can practise | /20 |
+| Every session starts fresh | /20 |
 | Evidence and honesty | /15 |
 | **Total** (not published) | /100 |

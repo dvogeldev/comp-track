@@ -13,9 +13,9 @@ You removed them from the team, and they can still open the project. How? This r
 **What rules you out:** a missed route for any person asked about. So does copying a shared check instead of importing it from `kit/`.
 
 **Dates**
-- Opens: [OPEN DATE]
-- Closes: [CLOSE DATE, TIME AND TIME ZONE]
-- Results and your personal feedback: [RESULTS DATE]
+- Opens: Wednesday, May 19, 2027
+- Closes: Wednesday, May 26, 2027, 11:59 PM EDT
+- Results and your personal feedback: Wednesday, June 2, 2027, 11:59 PM EDT
 
 **Prize:** [PRIZE]
 
@@ -25,6 +25,6 @@ You removed them from the team, and they can still open the project. How? This r
 3. Build it, run it in your own EdubaWare, and tag your commit `c10`.
 4. Post your repo link and tag in the comments before the close.
 
-Open to Premium and VIP members. Everyone who enters gets a feedback file, whether or not they place.
+Open to Premium and VIP members. You enter alone, and you can do every part of it alone. Everyone who enters gets a feedback file, whether or not they place.
 
 What will yours be for? Tell us your line of work in the comments. 👇

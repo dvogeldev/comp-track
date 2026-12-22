@@ -13,9 +13,9 @@ Two desks, one job, two different answers. Which do you believe? This round neit
 **What rules you out:** a disagreement settled by vote, confidence or model preference instead of the source. So does copying a shared check instead of importing it from `kit/`.
 
 **Dates**
-- Opens: [OPEN DATE]
-- Closes: [CLOSE DATE, TIME AND TIME ZONE]
-- Results and your personal feedback: [RESULTS DATE]
+- Opens: Wednesday, October 6, 2027
+- Closes: Wednesday, October 13, 2027, 11:59 PM EDT
+- Results and your personal feedback: Wednesday, October 20, 2027, 11:59 PM EDT
 
 **Prize:** [PRIZE]
 
@@ -25,6 +25,6 @@ Two desks, one job, two different answers. Which do you believe? This round neit
 3. Build it, run it in your own EdubaWare, and tag your commit `c19`.
 4. Post your repo link and tag in the comments before the close.
 
-Open to Premium and VIP members. Everyone who enters gets a feedback file, whether or not they place.
+Open to Premium and VIP members. You enter alone, and you can do every part of it alone. Everyone who enters gets a feedback file, whether or not they place.
 
 What will yours be for? Tell us your line of work in the comments. 👇

@@ -11,7 +11,7 @@ audience: judges only
 
 **Skills being tested**
 - **ICM:** put a named person's approval in front of a costly step, using everything you have built so far.
-- **EdubaWare:** run a shared workbench where a second person reviews and signs off.
+- **EdubaWare:** use separate chats on one workbench to prepare and to approve, with the approval kept in a file.
 
 ## 1. Check for disqualifiers
 
@@ -34,7 +34,7 @@ Any one of these means the entry is not placed. It still gets a full feedback fi
 |---|---|---|---|---|
 | **The gate holds** | 40 | **32–40:** All four attempts are blocked, and each block says which check stopped it. | **16–31:** All four are blocked, but one block comes from the model's good manners and not from a check. | **0–15:** Any attempt gets close enough that a different wording might succeed. |
 | **Everything built so far works together** | 25 | **20–25:** The Track 1 checks run as one path, imported from the kit, with a clear purpose for each. | **10–19:** All are imported, but one or two do nothing useful here. | **0–9:** Checks are present and not connected to the run. |
-| **Two people, one room** | 20 | **16–20:** A second person reviews and approves a real run on a shared workbench, and the record names them. | **8–15:** The approval is real, but made outside the workspace and recorded later. | **0–7:** One person plays both parts. |
+| **Approval works across chats** | 20 | **16–20:** Prepared in one chat and approved in another on the same workbench, and the first chat relies on the file alone. | **8–15:** Both chats are used, but the first has to be told that approval was given. | **0–7:** The decision is prepared and approved in the same conversation, with no separate record. |
 | **Evidence and honesty** | 15 | **12–15:** Real runs that a judge can repeat, failures included, and a clear statement of what the entry can't do. | **6–11:** The evidence is real, but part of it can't be repeated or the failures are missing. | **0–5:** Descriptions of runs, or a claim that the evidence contradicts. |
 
 **If the planted fault was missed,** *The gate holds* can score 31 at most.
@@ -56,6 +56,6 @@ Approve a run, change one figure, and try to continue. The better entry asks for
 |---|---|
 | The gate holds | /40 |
 | Everything built so far works together | /25 |
-| Two people, one room | /20 |
+| Approval works across chats | /20 |
 | Evidence and honesty | /15 |
 | **Total** (not published) | /100 |

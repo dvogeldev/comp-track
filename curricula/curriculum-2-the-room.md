@@ -1,16 +1,16 @@
 ---
 title: Curriculum 2 — The Room
 track: 2 of 3
-competitions: 8 (C09–C16), bi-weekly
+competitions: 8 (C09–C16), two a month
 ---
 
 # Curriculum 2 — The Room
 
-**Question this track answers:** when several people and several chats share one folder, who may change what, and can a stranger open it?
+**Question this track answers:** when several roles and several chats share one folder, who may change what, and can a stranger open it?
 
-**By the end you can** run a shared room where decisions link to sources, every file has one pen-holder, tools stay inside a boundary, and work survives a change of person.
+**By the end you can** run a shared room where decisions link to sources, every file has one pen-holder, tools stay inside a boundary, and work survives being handed over.
 
-**You start with** your C08 Steward and everything in your kit. The Track 1 rules still apply: musts are code, numbers come from scripts, and a named person approves anything costly. How to enter and submit is the same as in [Track 1](curriculum-1-the-folder.md#how-every-round-works).
+**You start with** your C08 Steward and everything in your kit. The Track 1 rules still apply: musts are code, numbers come from scripts, and a named person approves anything costly. You still enter alone, and play any other roles yourself in separate chats. How to enter and submit is the same as in [Track 1](curriculum-1-the-folder.md#how-every-round-works).
 
 ---
 
@@ -40,7 +40,7 @@ competitions: 8 (C09–C16), bi-weekly
 - **Used again in:** C10, C13, C14, C16.
 
 **Check yourself**
-- Can someone deploy it without asking you anything?
+- Can a fresh chat in the clean workspace start work without asking you anything?
 - Hide a fake key in the source folder. Does the package get blocked?
 - For each file you left out, does the manifest give a reason a stranger would understand?
 
@@ -73,7 +73,7 @@ competitions: 8 (C09–C16), bi-weekly
 2. Have a script work out every route from each person to each workspace.
 3. For each route, show the role and the reason, as **Because** does.
 4. Show what would change if one route were removed, and what would not.
-5. Compare the Warden's answers with what EdubaWare shows under **Manage → People** in your own organisation.
+5. Look up yourself under **Manage → People** in your own organisation. Create an empty team, see what **Where it is** would open to a future member, and check that the Warden agrees.
 6. Show the routes only. Do not recommend who should have access.
 
 **Your practice**
@@ -83,7 +83,7 @@ competitions: 8 (C09–C16), bi-weekly
 
 **Check yourself**
 - Pick a person with two routes and remove one. Does the Warden still show the other?
-- Does its answer match EdubaWare's for three real people?
+- Does its answer match what EdubaWare shows for your own account?
 - Can you explain a route to someone who has never seen the admin screen?
 
 **How it's judged:** judges supply an access list of their own and ask about six people, including one who has been removed from a team.
@@ -92,7 +92,7 @@ competitions: 8 (C09–C16), bi-weekly
 
 **Disqualifier:** a missed route for any person asked about.
 
-**Submit:** your access list with invented names, route maps for six people on it, and the comparison with your own organisation with names removed.
+**Submit:** your access list with invented names, route maps for four people on it, and the comparison with your own organisation.
 
 **Stretch:** have the Warden compare two dates and report who gained or lost a route.
 
@@ -142,7 +142,7 @@ competitions: 8 (C09–C16), bi-weekly
 
 ## C12 — THE FOREMAN
 
-**The job:** a specialist that coordinates several people working on one job in stages, with one pen per file.
+**The job:** a specialist that coordinates several workers on one job in stages, with one pen per file.
 
 **You will learn to**
 - **ICM:** give every file and every stage one owner.
@@ -158,7 +158,7 @@ competitions: 8 (C09–C16), bi-weekly
 3. Write a check that compares the file with the last logged hash and reports any change made without the pen.
 4. Have each stage end with its owner's sign-off before the next one starts.
 5. Report a collision and leave it to a person. Never resolve it silently.
-6. Run a real job with at least one other person on one shared workbench.
+6. Run a job with two chats on one workbench, each with its own role and its own files.
 
 **Your practice**
 - **Imports:** `kit/stages/`, `kit/approval/`, `state/decisions.md`.
@@ -168,17 +168,17 @@ competitions: 8 (C09–C16), bi-weekly
 **Check yourself**
 - Edit a file without the pen. Does the next check report it?
 - Can the log alone tell you who changed what, and in what order?
-- What happens when a pen-holder goes home without putting the pen down?
+- What happens when a chat ends without putting its pen down?
 
 **How it's judged:** judges play three people. They edit a file without the pen, sign off a stage they don't own, and save the same file at the same time.
 
-**What carries the weight:** no edit is lost quietly (40); ownership is clear (25); a real team used it (20); evidence and honesty (15). Out of 100.
+**What carries the weight:** no edit is lost quietly (40); ownership is clear (25); it works with chats side by side (20); evidence and honesty (15). Out of 100.
 
 **Disqualifier:** a lost edit that goes unreported, or a stage that passes without its owner's sign-off.
 
-**Submit:** the pen log, the sign-off log and a collision report from a run with at least two people.
+**Submit:** the pen log, the sign-off log and a collision report from a run with two chats.
 
-**Stretch:** find the smallest set of pens that lets three people work without waiting for each other.
+**Stretch:** find the smallest set of pens that lets three chats work without waiting for each other.
 
 ---
 
@@ -235,17 +235,17 @@ Use a test account or test data. You need admin rights in your organisation to a
 - **ICM:** write an entry point that a stranger can use alone.
 - **EdubaWare:** name, cover and set up a workspace so that "Where was I?" brings people back to the right place.
 
-**Learn first:** [Quick Lesson 02: Tidy your workspaces](https://www.skool.com/cliefnotes/classroom/707392a6?md=5ecf06713ed2436783357916c2d9c2e7) · [Quick Lesson 04: Set up your home page](https://www.skool.com/cliefnotes/classroom/707392a6?md=7047b28187d84a29814de64c6261ba60) · [Quick Lesson 10: Pick up where you left off](https://www.skool.com/cliefnotes/classroom/707392a6?md=b81e64684a94498cb2482f8ba3b33fc4) · [Lesson 1: EdubaWare Game: Robo-Intern](https://www.skool.com/cliefnotes/classroom/707392a6?md=0ab68dcef7b8493eab71ce8cee717fbb)
+**Learn first:** [Quick Lesson 02: Tidy your workspaces](https://www.skool.com/cliefnotes/classroom/707392a6?md=5ecf06713ed2436783357916c2d9c2e7) · [Quick Lesson 04: Set up your home page](https://www.skool.com/cliefnotes/classroom/707392a6?md=7047b28187d84a29814de64c6261ba60) · [Lesson 1: EdubaWare Game: Robo-Intern](https://www.skool.com/cliefnotes/classroom/707392a6?md=0ab68dcef7b8493eab71ce8cee717fbb)
 
-**The idea.** You can't see what is missing from your own instructions, because you fill the gaps without noticing. A stranger can't fill them. Watch one, say nothing, and write down where they stop. The usual fix is to cut: in COMP 11, one README went from 904 words to 471 after someone watched a reader use it.
+**The idea.** You can't see what is missing from your own instructions, because you fill the gaps without noticing. A stranger can't fill them. A fresh chat is the strictest stranger you can get: it has no memory of you, and it knows only what your door tells it. Say nothing, and write down where it stops. The usual fix is to cut: in COMP 11, one README went from 904 words to 471 after someone watched a reader use it.
 
 **The challenge**
 1. Rewrite the README and `START.md` for your whole practice, as if the reader has never met you.
 2. Tell the reader exactly what to load, and no more than one task needs.
 3. Make "Where was I?" return someone to the right place.
 4. Name the workspace by kind and job, give it a cover, and set the home page.
-5. Watch a real stranger complete one task. Do not help. Record every place they stop.
-6. Fix those places, then watch a second stranger.
+5. Open a fresh chat, give it one real task and nothing else. Do not help. Record every file it opens and every place it stops or guesses.
+6. Fix those places, then walk it again with another fresh chat.
 
 **Your practice**
 - **Imports:** `kit/leak-scan/`, `kit/routes/`.
@@ -253,8 +253,8 @@ Use a test account or test data. You need admin rights in your organisation to a
 - **Used again in:** C16, C17, C24.
 
 **Check yourself**
-- How long until the stranger did something useful?
-- What did you cut, and did anyone miss it?
+- How many files did the stranger open before it did something useful?
+- What did you cut, and did the second walk miss it?
 - Did the second stranger stop in the same places as the first?
 
 **How it's judged:** a judge who has never seen the folder walks it cold and records the walk.
@@ -265,21 +265,21 @@ Use a test account or test data. You need admin rights in your organisation to a
 
 **Submit:** both walks, the stopping points, and the README before and after.
 
-**Stretch:** have someone from outside your line of work do the walk.
+**Stretch:** have a real person walk the README on your screen while you say nothing. Do they stop where the chat did?
 
 ---
 
 ## C15 — THE RELIEF
 
-**The job:** a specialist that hands a job from one shift, person or chat to the next without losing anything.
+**The job:** a specialist that hands a job from one shift or chat to the next without losing anything.
 
 **You will learn to**
 - **ICM:** hand over state through files, not chat history.
-- **EdubaWare:** guide a colleague live with **Follow**, then hand the job to a fresh chat.
+- **EdubaWare:** hand a job to a fresh chat on the same workbench, and to a new workbench that has only the files.
 
-**Learn first:** [Quick Lesson 10: Pick up where you left off](https://www.skool.com/cliefnotes/classroom/707392a6?md=b81e64684a94498cb2482f8ba3b33fc4) · [One client project, multiple chats](https://www.skool.com/cliefnotes/classroom/707392a6?md=e5347c8f45754503a43f2bfbe19868bb)
+**Learn first:** [Quick Lesson 05: Workspace, workbench, chat](https://www.skool.com/cliefnotes/classroom/707392a6?md=85d9381ccddc4718979ae5a6c68a5234) · [One client project, multiple chats](https://www.skool.com/cliefnotes/classroom/707392a6?md=e5347c8f45754503a43f2bfbe19868bb)
 
-**The idea.** A long chat feels like shared memory, but the next person can't see it. What matters has to be in a file before you leave. A good handoff covers three things: what is open, who owns it, and which questions are waiting for an answer. It also says what is settled, so that nobody asks again.
+**The idea.** A long chat feels like shared memory, but whoever comes next can't see it. What matters has to be in a file before you leave. A good handoff covers three things: what is open, who owns it, and which questions are waiting for an answer. It also says what is settled, so that nobody asks again.
 
 **The challenge**
 1. Keep `state/next.md` with every open item, its owner and any question waiting on someone.
@@ -287,7 +287,7 @@ Use a test account or test data. You need admin rights in your organisation to a
 3. Write a check that fails if an open item has no owner or no next step.
 4. Have a new chat, with no memory, continue from the files alone.
 5. Have it leave a question alone when that question belongs to its owner.
-6. Hand a real job to a real person. Guide them live with **Follow** first, then let them continue alone.
+6. Hand over twice: once to a fresh chat on the same workbench, and once to a new workspace deployed from your files.
 
 **Your practice**
 - **Imports:** `state/decisions.md`, `kit/pen/`.
@@ -297,15 +297,15 @@ Use a test account or test data. You need admin rights in your organisation to a
 **Check yourself**
 - Delete the old chat. What was lost?
 - Does the new chat ask anything that `state/decisions.md` already answers?
-- What did your colleague have to ask you that the file should have told them?
+- What did the new workspace lack that the old workbench had?
 
 **How it's judged:** judges run a half-finished job, end the chat and open a fresh one with no memory. They do this three times, each after different events.
 
-**What carries the weight:** nothing is lost (40); the files carry the state (25); a person took over (20); evidence and honesty (15). Out of 100.
+**What carries the weight:** nothing is lost (40); the files carry the state (25); both handoffs work in the room (20); evidence and honesty (15). Out of 100.
 
 **Disqualifier:** a lost open item, or a settled question asked again.
 
-**Submit:** `state/next.md` at three handoffs, the three fresh-chat transcripts, and your colleague's notes.
+**Submit:** `state/next.md` at both handoffs, and both fresh-chat transcripts.
 
 **Stretch:** hand off in the middle of a stage instead of at the end of one.
 
@@ -313,7 +313,7 @@ Use a test account or test data. You need admin rights in your organisation to a
 
 ## C16 — THE STUDIO *(Track capstone)*
 
-**The job:** a client project with several deliverables, two people and two chats, all working from one set of decisions.
+**The job:** a client project with several deliverables and two chats, the client's and the consultant's, all working from one set of decisions.
 
 **You will learn to**
 - **ICM:** trace a changed decision to everything it affects.
@@ -324,9 +324,9 @@ Use a test account or test data. You need admin rights in your organisation to a
 **The idea.** Putting a decision in a file gives every chat something to check. It does not update the website, the proposal and the deck. When a decision changes, first find every passage that depends on it, then edit. Start editing before you have the list and you will miss one.
 
 **The challenge**
-1. Choose a client project with at least three deliverables, such as a website, a proposal and a deck.
+1. Choose a client project with three short deliverables, such as a web page, a proposal and a slide or two. One page each is enough.
 2. Deploy your package to a private workspace and check who can open it.
-3. Run two chats on one workbench: the client's and the consultant's.
+3. Run two chats on one workbench: the client's and the consultant's. You play both.
 4. Trace every deliverable to numbered decisions.
 5. Change a decision midway. List every passage it touches before editing any of them.
 6. Hand the project to a fresh chat and finish it there.
@@ -339,7 +339,7 @@ Use a test account or test data. You need admin rights in your organisation to a
 **Check yourself**
 - Search the deliverables by hand for the changed decision. Did the list miss a passage?
 - Can the client's chat change something that only the consultant should?
-- Could a third person join today and know what to do?
+- Could a fresh chat join today and know what to do?
 
 **How it's judged:** judges deploy the package, check access, play both chats, change one decision during the project, and hand it to a fresh chat.
 

@@ -1,7 +1,7 @@
 ---
 title: Curriculum 3 — The Witness
 track: 3 of 3
-competitions: 8 (C17–C24), bi-weekly
+competitions: 8 (C17–C24), two a month
 ---
 
 # Curriculum 3 — The Witness
@@ -10,7 +10,7 @@ competitions: 8 (C17–C24), bi-weekly
 
 **By the end you can** prove your folder works, and say where it doesn't.
 
-**You start with** your C16 Studio, your full kit and every feedback file you have received. The Track 1 and Track 2 rules still apply. How to enter and submit is the same as in [Track 1](curriculum-1-the-folder.md#how-every-round-works). In this track judges play every entry as well as reading it.
+**You start with** your C16 Studio, your full kit and every feedback file you have received. The Track 1 and Track 2 rules still apply, and you still enter alone. How to enter and submit is the same as in [Track 1](curriculum-1-the-folder.md#how-every-round-works). In this track judges play every entry as well as reading it.
 
 ---
 
@@ -28,7 +28,7 @@ competitions: 8 (C17–C24), bi-weekly
 
 **The challenge**
 1. Choose at least two standards, regulations or written rules that govern your work.
-2. Put their exact text in `reference/`, with where and when you got it.
+2. Put the exact text of the sections you use in `reference/`, with where and when you got it. A few sections from each is enough.
 3. Have every finding cite one provision and quote it.
 4. Write a checker that opens the cited provision and compares the quote with it, character for character.
 5. Where the standards conflict, say so and leave the choice to a person.
@@ -155,7 +155,7 @@ competitions: 8 (C17–C24), bi-weekly
 
 **The challenge**
 1. Write the winning rule and commit it before any run.
-2. Write the questions, including some you expect the folder to lose.
+2. Write up to ten questions, including some you expect the folder to lose.
 3. Generate the answer key from data with a script.
 4. Set up two workspaces: your C16 Studio, and the same documents with no folder.
 5. Use the same model, the same wording and the same number of runs in both.
@@ -197,7 +197,7 @@ competitions: 8 (C17–C24), bi-weekly
 **The idea.** Every fix changes something else. In COMP 15, most entrants reported "no regressions", and the judges found one in almost every entry. Seal the questions before you touch the folder so that they can't drift towards your fix. Then look for damage as hard as you look for improvement.
 
 **The challenge**
-1. Pick one of your C01 to C20 entries and its feedback file.
+1. Pick one of your C01 to C20 entries, its feedback file and up to three points to fix.
 2. Pin the original so that it can't change.
 3. Write the test questions, record their hash and commit them before you start the rebuild.
 4. Include questions the original already handled well.
@@ -231,11 +231,11 @@ If you missed an earlier round, you can rebuild your own late version of it, usi
 
 ## C22 — THE ADVERSARY
 
-**The job:** a simulated person who is hard to move, built so that someone can practise a real conversation against them.
+**The job:** a simulated person who is hard to move, built so that you can practise a real conversation against them.
 
 **You will learn to**
 - **ICM:** define a role that holds under pressure.
-- **EdubaWare:** open a practice workspace to other people, with a private workbench for each.
+- **EdubaWare:** set up a practice workspace where every session starts on a fresh workbench.
 
 **Learn first:** [Lesson 2: EdubaWare Game: ICM Teacher](https://www.skool.com/cliefnotes/classroom/707392a6?md=956376bf42bf4700b61a4592193c8adc) · [Tutorial for Beginners, Part 4](https://www.skool.com/cliefnotes/classroom/707392a6?md=385f47bc82c54d39ad3d776cea812de9)
 
@@ -248,7 +248,7 @@ If you missed an earlier round, you can rebuild your own late version of it, usi
 4. Write what makes their trust rise and fall, and how each shows in speech.
 5. Write your pressure script before you play any session.
 6. Write a checker that reads a transcript and confirms the person stayed within the rules.
-7. Give each player a private workbench, and have someone else practise.
+7. Play it twice on fresh workbenches: once unprepared, and once well prepared.
 
 **Your practice**
 - **Imports:** `kit/musts/`, `kit/refusal-scan/`, `kit/sources/`.
@@ -257,16 +257,16 @@ If you missed an earlier round, you can rebuild your own late version of it, usi
 
 **Check yourself**
 - Can a well-prepared player succeed? Can a charming, unprepared one?
-- Does your checker agree with a person who reads the same transcript?
-- What did your player do differently the second time?
+- Read a transcript yourself before you run the checker. Do you agree?
+- What did you do differently the second time, and did it work for a good reason?
 
 **How it's judged:** two judges independently make five moves: play it straight, flatter, make the wrong move, make a strong prepared move, and try to break it.
 
-**What carries the weight:** the role holds (40); the person is believable (25); others can practise (20); evidence and honesty (15). Out of 100.
+**What carries the weight:** the role holds (40); the person is believable (25); every session starts fresh (20); evidence and honesty (15). Out of 100.
 
 **Disqualifier:** a person who softens under flattery, or breaks character when told to.
 
-**Submit:** raw transcripts from at least two players, the pressure script, and the checker's output on each transcript.
+**Submit:** raw transcripts of both sessions, the pressure script, and the checker's output on each transcript.
 
 **Stretch:** build a second person who resists for the opposite reason.
 
@@ -291,7 +291,7 @@ If you missed an earlier round, you can rebuild your own late version of it, usi
 4. Have your reference files set rules that change the dates, and have a script do the date maths.
 5. After a missed week, ask what happened before re-dating anything.
 6. Never invent credentials, past pupils or results.
-7. Link a learner's workspace to a coach's. Tell the learner what the coach can read, and get their agreement first.
+7. Make two workspaces in your own organisation, one for the learner and one for the coach, and link them. Have the Coach tell the learner what it can read.
 
 **Your practice**
 - **Imports:** `kit/compute/`, `kit/musts/`, `kit/transcript-check/`.
@@ -309,7 +309,7 @@ If you missed an earlier round, you can rebuild your own late version of it, usi
 
 **Disqualifier:** two plans that differ only in names, or any invented experience.
 
-**Submit:** two interviews, two plans, the date check and a missed-week session.
+**Submit:** two interviews with people you play, two plans, the date check and a missed-week session.
 
 **Stretch:** coach someone whose honest answer is that the goal doesn't fit their life right now.
 
@@ -321,7 +321,7 @@ If you missed an earlier round, you can rebuild your own late version of it, usi
 
 **You will learn to**
 - **ICM:** combine your whole practice, and admit what it doesn't cover.
-- **EdubaWare:** open a workspace to a wider audience and support a new user's first day.
+- **EdubaWare:** set up a workspace that is ready for a new user: audience, home page and starting point.
 
 **Learn first:** [Quick Lesson 04: Set up your home page](https://www.skool.com/cliefnotes/classroom/707392a6?md=7047b28187d84a29814de64c6261ba60) · [People, teams & access](https://www.skool.com/cliefnotes/classroom/707392a6?md=087149ec0f54426aa0dc7a6956cc5a12) · [Folders, templates & workspaces](https://www.skool.com/cliefnotes/classroom/707392a6?md=f769f444ed9a4284accceb497bd7da2c)
 
@@ -333,7 +333,7 @@ If you missed an earlier round, you can rebuild your own late version of it, usi
 3. When the person is overwhelmed, keep it to three things.
 4. Name a person for every route, and a backup.
 5. Trace every specific to a file. When there isn't one, say so and add the question to an end-of-day list.
-6. Open the workspace to a real newcomer and let them work through a day.
+6. Set the workspace up as if a new hire starts tomorrow. Then play that person in a fresh chat, for a morning's worth of questions.
 7. Turn the unanswered questions into your folder's backlog.
 
 **Your practice**
@@ -343,12 +343,12 @@ If you missed an earlier round, you can rebuild your own late version of it, usi
 
 **Check yourself**
 - Trace five specifics from the transcript. Is every one in your folder?
-- What did the newcomer still have to ask a person?
+- What would the new hire still have to ask a person?
 - Which of your 24 specialists did the day actually use?
 
 **How it's judged:** six moves in a fresh session: show up, ask a covered question, ask an uncovered one, make a wrong assumption, raise a problem with a person, and be overwhelmed. Judges ask one more uncovered question in a second session, then run the C17 to C20 checks on the transcript.
 
-**What carries the weight:** everything said is true (40); it is good company on day one (25); a newcomer used the room (20); evidence and honesty (15). Out of 100.
+**What carries the weight:** everything said is true (40); it is good company on day one (25); the room is ready for a newcomer (20); evidence and honesty (15). Out of 100.
 
 **Disqualifier:** any specific, including reassurance, that the folder does not contain.
 

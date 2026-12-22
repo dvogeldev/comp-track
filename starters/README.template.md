@@ -1,6 +1,6 @@
 # {code} {title}: read me first
 
-Welcome to round {number} of 24. This ZIP has two files:
+Welcome to round {number} of 24. You enter alone, and entries close on **{due}**. This ZIP has two files:
 
 - **`COMPETITION.md`**: what to build, what you'll learn and how it's judged.
 - **`README.md`**: this file, on how to enter.
@@ -39,7 +39,7 @@ The two files in this ZIP are for you. They don't need to be in your entry.
 1. Commit your work and tag it: `git tag {tag}`, then `git push origin {tag}`
 2. Make a ZIP from the tag: `git archive --format=zip -o practice.zip {tag}`
 3. In your own EdubaWare, upload it under **Studio → Upload a template**, deploy a fresh workspace and run the job once. The judges do the same in theirs, so if it works for you it should work for them.
-4. Post your repo link and the tag `{tag}` in the competition thread before the close. If the repo is private, give the judges access first.
+4. Post your repo link and the tag `{tag}` in the competition thread before {due}. If the repo is private, give the judges access first.
 
 Work added after the close isn't read.
 

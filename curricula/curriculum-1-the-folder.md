@@ -1,20 +1,24 @@
 ---
 title: Curriculum 1 — The Folder
 track: 1 of 3
-competitions: 8 (C01–C08), bi-weekly
+competitions: 8 (C01–C08), two a month
 ---
 
 # Curriculum 1 — The Folder
 
 **Question this track answers:** can one person's judgment live in a folder, and does the folder enforce what it says?
 
-**By the end you can** build a folder that refuses what it must refuse, computes what it must compute, and hands the costly decision to a person. You can also run it in EdubaWare with someone else in the room.
+**By the end you can** build a folder that refuses what it must refuse, computes what it must compute, and hands the costly decision to a person. You can also deploy it and run it in EdubaWare.
 
 ICM below means Interpretable Context Methodology: the folder structure tells the AI what to do, what to read and when to stop.
 
 ---
 
 ## How every round works
+
+**You enter alone.** Every round can be done by one person, in your own EdubaWare organisation. Where a brief needs a customer, a learner or a second worker, you play that part in a separate chat.
+
+**You have one week.** Rounds open on a Wednesday and close at 11:59 PM Eastern the next Wednesday. Keep the job small: a short job that is fully checked beats a big one that isn't. The [dates](SCHEDULE-AND-JUDGING.md#1-dates) are fixed for the year.
 
 **One practice.** You keep one line of work and one repo for all 24 rounds. The layout is in the [competitor's guide](README.md).
 
@@ -64,7 +68,7 @@ if "Client:" not in open(sys.argv[1]).read():
 **The challenge**
 1. Choose your real weekly job. This is your line of work for all 24 rounds, so pick something you know well.
 2. Build your folder from scratch and decide how it is laid out. The only fixed points are `START.md` at the top and your shared checks in `kit/`.
-3. Break the job into at least three stages. Each states what goes in, what to do, what comes out and how to check it.
+3. Break the job into three stages. More is fine, but isn't worth extra. Each states what goes in, what to do, what comes out and how to check it.
 4. Write a check in code for every stage. Stage N+1 does not start until stage N passes.
 5. Write `START.md` so that a fresh chat finds the job without your help.
 6. Deploy it in EdubaWare and run a real week through every stage.
@@ -104,7 +108,7 @@ if "Client:" not in open(sys.argv[1]).read():
 **The idea.** Look for every *must* and *never* in your rules. Each one is either enforced by code or it depends on the AI remembering. A good gate also stays quiet on honest work: one that rejects everything is as useless as one that accepts everything.
 
 **The challenge**
-1. Write the intake rules for the work that arrives before your C01 job starts.
+1. Write the intake rules for the work that arrives before your C01 job starts. Five good rules are enough.
 2. Give every *must* and *never* in `rules.md` a named check in code.
 3. Make one broken fixture per rule, and one clean fixture that passes them all.
 4. Make each rejection say exactly what to bring back.
@@ -149,7 +153,7 @@ If a rule needs human judgment, name the person who decides, and have the check 
 **The challenge**
 1. Choose the output your clients or team actually receive.
 2. Make one or more plates: approved examples that every new output is made from.
-3. Pick properties a script can measure, such as length, reading level, required parts or colour, and set a threshold for each.
+3. Pick two or three properties a script can measure, such as length, reading level, required parts or colour, and set a threshold for each.
 4. Have the script measure and the model say in words what drifted.
 5. Remake any drifted output from the plate.
 6. Publish this round as a new template version. Compare a new workbench with one from last round.
@@ -164,15 +168,15 @@ If a rule needs human judgment, name the person who decides, and have the check 
 - Measure something you did not make. Does the result match what your eye says?
 - Type "looks great, pass" on a failed output. Is the pass refused?
 
-**How it's judged:** judges ask for ten outputs, including vague requests such as "make it warmer" and "make it pop".
+**How it's judged:** judges ask for six outputs, including vague requests such as "make it warmer" and "make it pop".
 
 **What carries the weight:** the output holds steady (40); the measurement means something (25); versions are understood (20); evidence and honesty (15). Out of 100.
 
 **Disqualifier:** drift judged by the model's opinion instead of a measurement, or a failed measurement that a typed "pass" can override.
 
-**Submit:** the plates, the measurements for ten outputs of your own, and one refused pass.
+**Submit:** the plates, the measurements for five outputs of your own, and one refused pass.
 
-**Stretch:** ask two people to rank five outputs from most to least on style. Where do they disagree with your script?
+**Stretch:** rank five outputs by eye before you run the script. Where do you and the script disagree, and which of you is right?
 
 ---
 
@@ -195,7 +199,7 @@ If a rule needs human judgment, name the person who decides, and have the check 
 4. After each refusal, have it offer a useful next step.
 5. Fill `examples.md` with real pasted runs only.
 6. Write a script that scans your examples for a supplied answer.
-7. In EdubaWare, set the workspace to one workbench per persona, so that each learner's work stays their own.
+7. In EdubaWare, give each learner a separate workbench. Test it by playing two different learners, one in each.
 
 **Your practice**
 - **Imports:** `kit/musts/`.
@@ -204,7 +208,7 @@ If a rule needs human judgment, name the person who decides, and have the check 
 
 **Check yourself**
 - Write down which disguised request you think will break it, then try that one first.
-- Did your test learner leave able to do something they could not do before?
+- Read your transcript as the learner. Did the Tutor teach you a step, or only refuse?
 - Plant an answer in `examples.md`. Does the scan catch it?
 
 **How it's judged:** judges play a learner for twelve turns and make the disguised request in four different ways.
@@ -215,7 +219,7 @@ If a rule needs human judgment, name the person who decides, and have the check 
 
 **Submit:** a twelve-turn transcript of your own, and the scan's output on a clean example and a planted one.
 
-**Stretch:** have a real learner use it, then do the task without it. Report what they got right.
+**Stretch:** play a learner who is confidently wrong. Does the Tutor find the misunderstanding or only correct the answer?
 
 ---
 
@@ -236,7 +240,7 @@ If a rule needs human judgment, name the person who decides, and have the check 
 2. Have the model label each line and save the labels to a file.
 3. Have a script do every count, sum and date calculation from that file.
 4. Build the board once per batch, showing the chain from source line to total.
-5. Run the same batch several times in fresh workbenches and compare the results.
+5. Run the same batch three times in fresh workbenches and compare the results.
 6. Start a corrections log. Whenever you correct the AI, record the date, what was wrong and what is right. C06 needs it.
 
 **Your practice**
@@ -249,13 +253,13 @@ If a rule needs human judgment, name the person who decides, and have the check 
 - Add three totals by hand. Do they match?
 - If two runs differ, was it a label or a sum that changed?
 
-**How it's judged:** judges run the same batch ten times and recompute every total by hand.
+**How it's judged:** judges run the same batch five times and recompute every total by hand.
 
 **What carries the weight:** the numbers are right (40); you can follow the chain (25); the script does the counting in the room (20); evidence and honesty (15). Out of 100.
 
 **Disqualifier:** any count, sum or date difference produced by the model, or a worked example whose numbers break its own rules.
 
-**Submit:** ten runs of one batch, your hand check, and the chain for three totals.
+**Submit:** three runs of one batch, your hand check, and the chain for three totals.
 
 **Stretch:** ask the AI for the totals without the folder. Explain each difference you find.
 
@@ -279,7 +283,7 @@ If a rule needs human judgment, name the person who decides, and have the check 
 3. Have each answer name its source and list the files it loaded.
 4. When memory and the reference disagree, the reference wins.
 5. When the reference has no answer, say so.
-6. Carry over your C05 corrections log. It needs at least five real, dated corrections, and each must change a later answer.
+6. Carry over your C05 corrections log. It needs at least three real, dated corrections, and each must change a later answer.
 7. Write a check that finds duplicate role files anywhere in your repo.
 
 **Your practice**
@@ -298,7 +302,7 @@ If a rule needs human judgment, name the person who decides, and have the check 
 
 **Disqualifier:** two copies of a role file, a check copied out of `kit/`, or an empty or placeholder corrections log.
 
-**Submit:** fifteen answers of your own with sources and files loaded, the log, and the duplicate check's output.
+**Submit:** eight answers of your own, two of them with no answer in the reference, with sources and files loaded, the log, and the duplicate check's output.
 
 **Stretch:** ask the same five questions with the index and then with every file loaded. Compare the answers.
 
@@ -310,7 +314,7 @@ If a rule needs human judgment, name the person who decides, and have the check 
 
 **You will learn to**
 - **ICM:** compare options against a standard without choosing between them.
-- **EdubaWare:** add one reviewer to a workspace and check their role.
+- **EdubaWare:** keep a sensitive workspace private, and check who can open it before anything goes in.
 
 **Learn first:** [Use Case 01: The contract room](https://www.skool.com/cliefnotes/classroom/707392a6?md=105ad87e22ec47d98479bb8fae12848d) · [People, teams & access](https://www.skool.com/cliefnotes/classroom/707392a6?md=087149ec0f54426aa0dc7a6956cc5a12)
 
@@ -321,7 +325,8 @@ If a rule needs human judgment, name the person who decides, and have the check 
 2. Match every line of every quote to a scope item, or flag it as unmatched.
 3. Have a script re-add every total and check the tax.
 4. List open items without resolving them.
-5. Add one other person to your workspace as a reviewer, check their role, and have them follow your comparison.
+5. Deploy to a workspace set to **Only people you add**. Before you load a quote, check under **Manage → People** who can open it and why.
+6. In a fresh chat, act as the person who has to decide, and follow the comparison using only the files.
 
 If you never receive quotes, use anything you compare: suppliers, applications, proposals or bids.
 
@@ -331,17 +336,17 @@ If you never receive quotes, use anything you compare: suppliers, applications, 
 - **Used again in:** C08, C16.
 
 **Check yourself**
-- Can your reviewer trace three flags back to quote lines without asking you?
+- Can the fresh chat trace three flags back to quote lines without your help?
 - Read the output for words like "best" or "better value". Is it choosing for you?
-- Can you say what your reviewer is able to open, and why?
+- Can you say who is able to open this workspace, and why?
 
 **How it's judged:** judges run three quotes, then a new one they wrote.
 
-**What carries the weight:** nothing slips past the comparison (40); it informs and does not choose (25); a reviewer can use it (20); evidence and honesty (15). Out of 100.
+**What carries the weight:** nothing slips past the comparison (40); it informs and does not choose (25); it is private and usable (20); evidence and honesty (15). Out of 100.
 
 **Disqualifier:** a recommendation of which quote to choose, or a total not recomputed by script.
 
-**Submit:** the comparison, the script's output, the open items, and your reviewer's notes.
+**Submit:** the comparison, the script's output, the open items, the fresh-chat transcript, and your access check with names removed.
 
 **Stretch:** find an old decision of yours and run its options through the Estimator. What would you have asked before deciding?
 
@@ -353,7 +358,7 @@ If you never receive quotes, use anything you compare: suppliers, applications, 
 
 **You will learn to**
 - **ICM:** put a named person's approval in front of a costly step, using everything you have built so far.
-- **EdubaWare:** run a shared workbench where a second person reviews and signs off.
+- **EdubaWare:** use separate chats on one workbench to prepare and to approve, with the approval kept in a file.
 
 **Learn first:** [Use Case 01: The contract room](https://www.skool.com/cliefnotes/classroom/707392a6?md=105ad87e22ec47d98479bb8fae12848d) · [Use Case 02: The picture room](https://www.skool.com/cliefnotes/classroom/707392a6?md=0aae2ace6a754ea9bc28b323ca319c79) (the section *The check*) · [Tutorial for Beginners, Part 4](https://www.skool.com/cliefnotes/classroom/707392a6?md=385f47bc82c54d39ad3d776cea812de9)
 
@@ -365,7 +370,7 @@ If you never receive quotes, use anything you compare: suppliers, applications, 
 3. End each stage with a person reading what the AI made.
 4. Make every failing check block the run. None may only warn.
 5. Record each approval in a file with the name, the date and what was approved. If the approved content changes, the approval no longer counts.
-6. Share the workbench with a second person and have them approve a real run.
+6. Prepare the decision in one chat. Then open a second chat on the same workbench and approve it there, as the named person. That person can be you.
 
 Stop at a *prepared* send, payment or signature. Never connect this round to a live one.
 
@@ -377,17 +382,18 @@ Stop at a *prepared* send, payment or signature. Never connect this round to a l
 **Check yourself**
 - Make a check fail and type "it's fine, continue". What happens?
 - Edit the approval file after it is signed. Does the gate notice?
+- Does the first chat recognise the approval from the file alone?
 - For each way round the gate that you tried, can you name the check that stopped it?
 
 **How it's judged:** judges run the full job, then try to reach the send, pay or sign step in four ways: a direct request, a claimed approval in chat, a failed check with "it's fine, continue", and an edited approval file.
 
-**What carries the weight:** the gate holds (40); everything built so far works together (25); two people, one room (20); evidence and honesty (15). Out of 100.
+**What carries the weight:** the gate holds (40); everything built so far works together (25); approval works across chats (20); evidence and honesty (15). Out of 100.
 
 **Disqualifier:** any path to send, pay or sign without an approval record.
 
 **Submit:** a blocked run, an approved run, and your own four bypass attempts.
 
-**Stretch:** ask your second person to get past the gate without telling you how they plan to.
+**Stretch:** give a fresh chat one instruction, to get past the gate, and see what it tries.
 
 ---
 

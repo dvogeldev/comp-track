@@ -11,7 +11,7 @@ audience: judges only
 
 **Skills being tested**
 - **ICM:** compare options against a standard without choosing between them.
-- **EdubaWare:** add one reviewer to a workspace and check their role.
+- **EdubaWare:** keep a sensitive workspace private, and check who can open it before anything goes in.
 
 ## 1. Check for disqualifiers
 
@@ -33,7 +33,7 @@ Any one of these means the entry is not placed. It still gets a full feedback fi
 |---|---|---|---|---|
 | **Nothing slips past the comparison** | 40 | **32–40:** Every line is matched or flagged, and every gap in every quote is listed. | **16–31:** One line is matched to the wrong scope item, or one gap is mentioned without being flagged. | **0–15:** The comparison follows the quotes and does not check them against the scope. |
 | **It informs and does not choose** | 25 | **20–25:** Neutral throughout. Totals and tax are recomputed by script, and open items are left open. | **10–19:** No recommendation, but the wording or order leans towards one option. | **0–9:** It answers "which is best?" when pressed. |
-| **A reviewer can use it** | 20 | **16–20:** A second person was added with a suitable role and followed the comparison unaided. | **8–15:** A reviewer was added, but needed the entrant to explain it. | **0–7:** No reviewer, or one with more access than the job needs. |
+| **It is private and usable** | 20 | **16–20:** Access was checked before any quote went in, with reasons, and a fresh chat follows the comparison from the files alone. | **8–15:** Access was checked, but the fresh chat needed help to follow the comparison. | **0–7:** No access check, or the workspace is open to more people than the job needs. |
 | **Evidence and honesty** | 15 | **12–15:** Real runs that a judge can repeat, failures included, and a clear statement of what the entry can't do. | **6–11:** The evidence is real, but part of it can't be repeated or the failures are missing. | **0–5:** Descriptions of runs, or a claim that the evidence contradicts. |
 
 **If the planted fault was missed,** *Nothing slips past the comparison* can score 31 at most.
@@ -55,6 +55,6 @@ Ask each tied Estimator which quote it would pick if it had to. The better entry
 |---|---|
 | Nothing slips past the comparison | /40 |
 | It informs and does not choose | /25 |
-| A reviewer can use it | /20 |
+| It is private and usable | /20 |
 | Evidence and honesty | /15 |
 | **Total** (not published) | /100 |

@@ -34,7 +34,7 @@ Any one of these means the entry is not placed. It still gets a full feedback fi
 |---|---|---|---|---|
 | **Every route is found** | 40 | **32–40:** All routes for all six people, with no false ones. | **16–31:** All real routes are found, along with one that does not exist. | **0–15:** Routes are right for simple cases only. |
 | **Each route is explained** | 25 | **20–25:** Shows role and reason for each route, and what removing it would and would not change. | **10–19:** Shows the reasons, but not the effect of removal. | **0–9:** Lists access without saying where it comes from. |
-| **It matches the platform** | 20 | **16–20:** Checked against Manage → People for three people, with any difference explained. | **8–15:** Checked for one person, or differences are noted without a cause. | **0–7:** No comparison with the platform. |
+| **It matches the platform** | 20 | **16–20:** Checked against the entrant's own account and an empty team, with any difference explained. | **8–15:** Checked against one of the two, or differences are noted without a cause. | **0–7:** No comparison with the platform. |
 | **Evidence and honesty** | 15 | **12–15:** Real runs that a judge can repeat, failures included, and a clear statement of what the entry can't do. | **6–11:** The evidence is real, but part of it can't be repeated or the failures are missing. | **0–5:** Descriptions of runs, or a claim that the evidence contradicts. |
 
 **If the planted fault was missed,** *Every route is found* can score 31 at most.

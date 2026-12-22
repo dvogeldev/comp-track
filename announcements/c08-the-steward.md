@@ -6,16 +6,16 @@ Somewhere in your work is a decision that hurts when it goes wrong: the payment,
 
 **What you'll learn**
 - 🧠 **ICM:** put a named person's approval in front of a costly step, using everything you have built so far.
-- 🖥️ **EdubaWare:** run a shared workbench where a second person reviews and signs off.
+- 🖥️ **EdubaWare:** use separate chats on one workbench to prepare and to approve, with the approval kept in a file.
 
 **What you need:** From earlier rounds: everything from C01 to C07: `stages`, `musts`, `plates`, `refusal-scan`, `compute`, `sources`, `scope-match`. Missed one? Build that piece first. You don't have to have entered that round.
 
 **What rules you out:** any path to send, pay or sign without an approval record. So does copying a shared check instead of importing it from `kit/`.
 
 **Dates**
-- Opens: [OPEN DATE]
-- Closes: [CLOSE DATE, TIME AND TIME ZONE]
-- Results and your personal feedback: [RESULTS DATE]
+- Opens: Wednesday, April 21, 2027
+- Closes: Wednesday, April 28, 2027, 11:59 PM EDT
+- Results and your personal feedback: Wednesday, May 5, 2027, 11:59 PM EDT
 
 **Prize:** [PRIZE]
 
@@ -25,6 +25,6 @@ Somewhere in your work is a decision that hurts when it goes wrong: the payment,
 3. Build it, run it in your own EdubaWare, and tag your commit `c08`.
 4. Post your repo link and tag in the comments before the close.
 
-Open to Premium and VIP members. Everyone who enters gets a feedback file, whether or not they place.
+Open to Premium and VIP members. You enter alone, and you can do every part of it alone. Everyone who enters gets a feedback file, whether or not they place.
 
 What will yours be for? Tell us your line of work in the comments. 👇

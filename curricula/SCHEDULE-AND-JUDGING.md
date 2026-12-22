@@ -1,24 +1,48 @@
 ---
-title: Schedule and judging standard — 24 bi-weekly competitions
+title: Schedule and judging standard — 24 two a month competitions
 applies to: curriculum-1-the-folder.md, curriculum-2-the-room.md, curriculum-3-the-witness.md
 ---
 
 # Schedule and judging standard
 
-## 1. Cadence
+## 1. Dates
 
-- One competition every **two weeks**. 24 competitions = 48 weeks (about eleven months).
-- Each competition runs in **two phases**:
-  - **Week 1 (open):** brief published, entries open, Premium and VIP only, as in COMP 08–18.
-  - **Week 2 (close and read):** submissions close on a fixed day. Judging starts after close, never before.
-- Week numbers below are relative: C01 opens in week 1, C02 in week 3, and so on. Set the calendar once the start date is fixed.
-- Competitions in the same track do not overlap. The next opens when the previous one's feedback package is posted.
+Every date is a Wednesday in 2027.
 
-| Track | Competitions | Weeks (opens) |
-|---|---|---|
-| 1 — The Folder | C01–C08 | 1, 3, 5, 7, 9, 11, 13, 15 |
-| 2 — The Room | C09–C16 | 17, 19, 21, 23, 25, 27, 29, 31 |
-| 3 — The Witness | C17–C24 | 33, 35, 37, 39, 41, 43, 45, 47 |
+- **Opens:** the 1st and 3rd Wednesday of each month.
+- **Entries due:** one week later (the 2nd and 4th Wednesday), at 11:59 PM Eastern.
+- **Results and feedback:** one week after that, by 11:59 PM Eastern. This is the 3rd Wednesday for the first round of the month. For the second it is the 5th Wednesday, or the 1st of the next month when there is no 5th.
+
+Entrants have one week to build and judges have one week to score. "Eastern" means EST until March 13 and from November 7, and EDT in between.
+
+| Round | Competition | Opens | Entries due | Results |
+|---|---|---|---|---|
+| C01 | The Apprentice | Jan 6 | Jan 13 | Jan 20 |
+| C02 | The Gatekeeper | Jan 20 | Jan 27 | Feb 3 |
+| C03 | The Stylist | Feb 3 | Feb 10 | Feb 17 |
+| C04 | The Tutor | Feb 17 | Feb 24 | Mar 3 |
+| C05 | The Bookkeeper | Mar 3 | Mar 10 | Mar 17 |
+| C06 | The Librarian | Mar 17 | Mar 24 | Mar 31 |
+| C07 | The Estimator | Apr 7 | Apr 14 | Apr 21 |
+| C08 | The Steward | Apr 21 | Apr 28 | May 5 |
+| C09 | The Packager | May 5 | May 12 | May 19 |
+| C10 | The Warden | May 19 | May 26 | Jun 2 |
+| C11 | The Recorder | Jun 2 | Jun 9 | Jun 16 |
+| C12 | The Foreman | Jun 16 | Jun 23 | Jun 30 |
+| C13 | The Connector | Jul 7 | Jul 14 | Jul 21 |
+| C14 | The Concierge | Jul 21 | Jul 28 | Aug 4 |
+| C15 | The Relief | Aug 4 | Aug 11 | Aug 18 |
+| C16 | The Studio | Aug 18 | Aug 25 | Sep 1 |
+| C17 | The Inspector | Sep 1 | Sep 8 | Sep 15 |
+| C18 | The Extractor | Sep 15 | Sep 22 | Sep 29 |
+| C19 | The Second Opinion | Oct 6 | Oct 13 | Oct 20 |
+| C20 | The Challenger | Oct 20 | Oct 27 | Nov 3 |
+| C21 | The Reviser | Nov 3 | Nov 10 | Nov 17 |
+| C22 | The Adversary | Nov 17 | Nov 24 | Dec 1 |
+| C23 | The Coach | Dec 1 | Dec 8 | Dec 15 |
+| C24 | The Colleague | Dec 15 | Dec 22 | Dec 29 |
+
+In most months, results are due on the same Wednesday that the next round opens. Post the results first, so that entrants have their one push when they start.
 
 ## 2. The intensity standard
 
@@ -41,7 +65,8 @@ Prize: set per round by the host. Earlier rounds used $500 (COMP 12) and $1,000 
 
 ## 3. Entry rules
 
-- Entry requires a repo the judges can open, and a tag dated on or before close. Late entries are read at the pin and labelled late.
+- Entry requires a repo the judges can open, and a tag dated on or before close. Late entries are not scored or placed, and the results say so (COMP 18 precedent).
+- Entries are solo. There are no two-person entries, and no brief needs a second person.
 - Each entrant may enter a round once. A second entry is allowed only if the first is disclosed, and the two go to different judges (COMP 10 precedent).
 - Repos that disappear after close are scored from the pin already captured. An entry that cannot be reached at judging is not placed, but its feedback file still says what was read.
 - Judges disclose any conflict before reading a pile. A conflict means the entry goes to another judge.
@@ -93,7 +118,6 @@ Round write-up is posted with the placement. Placement is named with its reason.
 
 ## 6. Open decisions for the host
 
-- Start date, to set the week calendar.
 - Prize amount per round, and whether all 24 carry a prize or only the three capstones.
 - Whether the three judges are the same people as before, and whether a new judge brings a fresh pile.
 - Whether Track 3 needs a different judge pool, since the hostile-persona and empty-arm rounds need more than reading.

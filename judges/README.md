@@ -9,6 +9,8 @@ There is one rubric per round in [`rubrics/`](rubrics/). Each one is a single pa
 
 **Do not share this folder, `HOSTS.md` or `SKILLS-MAP.md` with entrants.** The last two hint at what is planted. The planted faults also remain in this repository's history, because they used to sit in the briefs. Keep the repository private.
 
+You have one week: entries close on a Wednesday at 11:59 PM Eastern and results are due by the same time the next Wednesday. Prepare the inputs while the round is still open.
+
 ## Before the round closes
 
 1. Read the brief, then the rubric. They must agree. The brief publishes the four things that carry the weight, and the rubric scores only those.

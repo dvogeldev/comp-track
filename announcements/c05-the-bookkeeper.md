@@ -13,9 +13,9 @@ Ask an AI to add up your week and you will usually get a confident number. Somet
 **What rules you out:** any count, sum or date difference produced by the model, or a worked example whose numbers break its own rules.
 
 **Dates**
-- Opens: [OPEN DATE]
-- Closes: [CLOSE DATE, TIME AND TIME ZONE]
-- Results and your personal feedback: [RESULTS DATE]
+- Opens: Wednesday, March 3, 2027
+- Closes: Wednesday, March 10, 2027, 11:59 PM EST
+- Results and your personal feedback: Wednesday, March 17, 2027, 11:59 PM EDT
 
 **Prize:** [PRIZE]
 
@@ -25,6 +25,6 @@ Ask an AI to add up your week and you will usually get a confident number. Somet
 3. Build it, run it in your own EdubaWare, and tag your commit `c05`.
 4. Post your repo link and tag in the comments before the close.
 
-Open to Premium and VIP members. Everyone who enters gets a feedback file, whether or not they place.
+Open to Premium and VIP members. You enter alone, and you can do every part of it alone. Everyone who enters gets a feedback file, whether or not they place.
 
 What will yours be for? Tell us your line of work in the comments. 👇

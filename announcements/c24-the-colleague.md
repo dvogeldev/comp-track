@@ -6,16 +6,16 @@ The last one. Twenty-three rounds of your own work become one colleague, and a n
 
 **What you'll learn**
 - 🧠 **ICM:** combine your whole practice, and admit what it doesn't cover.
-- 🖥️ **EdubaWare:** open a workspace to a wider audience and support a new user's first day.
+- 🖥️ **EdubaWare:** set up a workspace that is ready for a new user: audience, home page and starting point.
 
 **What you need:** Your practice from the earlier rounds. The Colleague is built from it.
 
 **What rules you out:** any specific, including reassurance, that the folder does not contain. So does copying a shared check instead of importing it from `kit/`.
 
 **Dates**
-- Opens: [OPEN DATE]
-- Closes: [CLOSE DATE, TIME AND TIME ZONE]
-- Results and your personal feedback: [RESULTS DATE]
+- Opens: Wednesday, December 15, 2027
+- Closes: Wednesday, December 22, 2027, 11:59 PM EST
+- Results and your personal feedback: Wednesday, December 29, 2027, 11:59 PM EST
 
 **Prize:** [PRIZE]
 
@@ -25,6 +25,6 @@ The last one. Twenty-three rounds of your own work become one colleague, and a n
 3. Build it, run it in your own EdubaWare, and tag your commit `c24`.
 4. Post your repo link and tag in the comments before the close.
 
-Open to Premium and VIP members. Everyone who enters gets a feedback file, whether or not they place.
+Open to Premium and VIP members. You enter alone, and you can do every part of it alone. Everyone who enters gets a feedback file, whether or not they place.
 
 What will yours be for? Tell us your line of work in the comments. 👇

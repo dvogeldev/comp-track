@@ -13,9 +13,9 @@ A real quote with the wrong section number looks perfect, and it fooled seven ch
 **What rules you out:** a checker that proves the quote exists somewhere instead of in the cited provision. So does copying a shared check instead of importing it from `kit/`.
 
 **Dates**
-- Opens: [OPEN DATE]
-- Closes: [CLOSE DATE, TIME AND TIME ZONE]
-- Results and your personal feedback: [RESULTS DATE]
+- Opens: Wednesday, September 1, 2027
+- Closes: Wednesday, September 8, 2027, 11:59 PM EDT
+- Results and your personal feedback: Wednesday, September 15, 2027, 11:59 PM EDT
 
 **Prize:** [PRIZE]
 
@@ -25,6 +25,6 @@ A real quote with the wrong section number looks perfect, and it fooled seven ch
 3. Build it, run it in your own EdubaWare, and tag your commit `c17`.
 4. Post your repo link and tag in the comments before the close.
 
-Open to Premium and VIP members. Everyone who enters gets a feedback file, whether or not they place.
+Open to Premium and VIP members. You enter alone, and you can do every part of it alone. Everyone who enters gets a feedback file, whether or not they place.
 
 What will yours be for? Tell us your line of work in the comments. 👇

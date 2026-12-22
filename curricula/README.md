@@ -1,12 +1,12 @@
 ---
 title: Judgment Engineering — the competitor's guide
 audience: individual competitors
-competitions: 24, bi-weekly, in three tracks
+competitions: 24, two a month, in three tracks
 ---
 
 # Judgment Engineering — the competitor's guide
 
-Twenty-four competitions, one every two weeks, about eleven months in total. You enter as one person with one real line of work. You finish with a working practice: twenty-four specialists that all serve that work, a shared kit of checks they all use, a room other people can work in, and evidence that it holds up when strangers, documents and hostile people test it.
+Twenty-four competitions through 2027, two a month. Each gives you one week to build. You enter alone, with one real line of work. You finish with a working practice: twenty-four specialists that all serve that work, a shared kit of checks they all use, a room other people can work in, and evidence that it holds up when strangers, documents and hostile people test it.
 
 **The whole thing is additive.** Nothing you build is thrown away. Every round adds one specialist to your practice and at least one reusable check to your kit, and later rounds require what earlier rounds left behind. If you skip a round, a later round will ask for something you don't have.
 
@@ -19,7 +19,7 @@ Twenty-four competitions, one every two weeks, about eleven months in total. You
 
 Pick **one** real domain and keep it for all 24 rounds: your trade, your clients, your team's weekly job. Every specialist you build serves that same work. The Tutor teaches the job your Apprentice runs. The Bookkeeper counts the reports your Gatekeeper lets in. The Colleague onboards a new hire into the practice you built.
 
-A made-up example teaches less (ICM Teacher). A domain you actually work in gives you real inputs, real people to test with, and a reason to keep the folder after the prize is decided.
+A made-up example teaches less (ICM Teacher). A domain you actually work in gives you real inputs, real examples to test with, and a reason to keep the folder after the prize is decided.
 
 ## 2. The concepts
 
@@ -73,12 +73,23 @@ my-practice/
 
 You submit a repo link and a tag. Judges build the ZIP from that tag and run it in their own organisation.
 
-## 4. The two-week rhythm
+## 4. The one-week rhythm
 
-The same steps every round.
+Rounds open on the 1st and 3rd Wednesday of the month and close the next Wednesday at 11:59 PM Eastern. All the dates are in [SCHEDULE-AND-JUDGING.md](SCHEDULE-AND-JUDGING.md#1-dates).
 
 | When | Step |
 |---|---|
+| Wednesday | Read the brief, **disqualifier** first. Check **Imports** and that you have what it needs. Take the lessons under **Learn first**. |
+| Thursday | Make last round's **one push** and log it in `ledger/pushes.md`. Write your checks and one broken fixture for each. |
+| Friday to Sunday | Build the specialist on real inputs. Move anything reusable into `kit/`. |
+| Monday | Run it the way the judges will. Try to break it yourself. |
+| Tuesday | Save your evidence, failures included. Write down what it can't do. |
+| Wednesday | Build the ZIP from your tag, run it in a fresh workspace, and submit before 11:59 PM. Nothing after that is read. |
+| The week after | Judges score, and there is nothing to build. Catch up on a missed kit piece or take the next lessons. Your feedback arrives with the results. |
+
+**Keep it small.** One short job, fully checked, beats a big one that half works.
+
+---|---|
 | Day 1 | Read the brief. Read the **disqualifier** first, then **Imports**, and check you have what it needs. |
 | Day 1–2 | Apply last round's **one push** from your feedback file. Record it in `ledger/pushes.md`. |
 | Day 2–3 | Write your checks and fixtures before the specialist. One broken fixture per rule, one clean fixture that stays quiet. |
@@ -120,9 +131,9 @@ The same steps every round.
 | C11 | **The Recorder:** numbered decisions and contradiction checks | `state/decisions.md`, contradiction scan | decisions every chat reads the same |
 | C12 | **The Foreman:** staged teamwork with one pen per file | pen and sign-off logs, collision check | ownership of every file and stage |
 | C13 | **The Connector:** one outside tool behind the boundary | key scanning in the leak scan, known-answer test | tools that can't leak keys or write unasked |
-| C14 | **The Concierge:** the door, tested on a real stranger | stranger-walk record | a README people can use; rewrite your practice README here |
-| C15 | **The Relief:** hands work to the next shift or chat | `state/next.md`, handoff check | work that survives a change of person |
-| C16 | **The Studio:** a client project, two people, two chats | change-impact list | a shared room running every Track 2 gate together |
+| C14 | **The Concierge:** the door, tested on a chat that has never met you | stranger-walk record | a README people can use; rewrite your practice README here |
+| C15 | **The Relief:** hands work to the next shift or chat | `state/next.md`, handoff check | work that survives being handed over |
+| C16 | **The Studio:** a client project across two chats | change-impact list | a shared room running every Track 2 gate together |
 
 **Track 2 outcome:** a room a team can share. Decisions trace to sources, every file has one owner, tools are contained, a stranger can get in, and the next person can pick up where the last one stopped. **The Studio is your Track 3 starting material.**
 

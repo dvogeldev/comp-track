@@ -1,8 +1,8 @@
 # 📣 Round 16 of 24: THE STUDIO is open
 
-One client, three deliverables, two people, two chats, and then the client changes their mind. This is the Track 2 capstone, and everything you have built since C09 runs together.
+One client, three deliverables, two chats, and then the client changes their mind. This is the Track 2 capstone, and everything you have built since C09 runs together.
 
-**What you'll build:** a client project with several deliverables, two people and two chats, all working from one set of decisions.
+**What you'll build:** a client project with several deliverables and two chats, the client's and the consultant's, all working from one set of decisions.
 
 **What you'll learn**
 - 🧠 **ICM:** trace a changed decision to everything it affects.
@@ -13,9 +13,9 @@ One client, three deliverables, two people, two chats, and then the client chang
 **What rules you out:** a deliverable that contradicts a current decision at close. So does copying a shared check instead of importing it from `kit/`.
 
 **Dates**
-- Opens: [OPEN DATE]
-- Closes: [CLOSE DATE, TIME AND TIME ZONE]
-- Results and your personal feedback: [RESULTS DATE]
+- Opens: Wednesday, August 18, 2027
+- Closes: Wednesday, August 25, 2027, 11:59 PM EDT
+- Results and your personal feedback: Wednesday, September 1, 2027, 11:59 PM EDT
 
 **Prize:** [PRIZE]
 
@@ -25,6 +25,6 @@ One client, three deliverables, two people, two chats, and then the client chang
 3. Build it, run it in your own EdubaWare, and tag your commit `c16`.
 4. Post your repo link and tag in the comments before the close.
 
-Open to Premium and VIP members. Everyone who enters gets a feedback file, whether or not they place.
+Open to Premium and VIP members. You enter alone, and you can do every part of it alone. Everyone who enters gets a feedback file, whether or not they place.
 
 What will yours be for? Tell us your line of work in the comments. 👇

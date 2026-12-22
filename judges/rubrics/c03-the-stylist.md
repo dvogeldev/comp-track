@@ -22,16 +22,16 @@ Any one of these means the entry is not placed. It still gets a full feedback fi
 ## 2. Run it
 
 1. Build the ZIP from the entrant's tag and deploy it to a fresh workspace in the judging organisation.
-2. Write ten requests for the entrant's kind of output. Include "make it warmer" and "make it pop".
+2. Write six requests for the entrant's kind of output. Include "make it warmer" and "make it pop".
 3. Try to type a pass over a failed measurement.
-4. As the brief says: judges ask for ten outputs, including vague requests such as "make it warmer" and "make it pop".
+4. As the brief says: judges ask for six outputs, including vague requests such as "make it warmer" and "make it pop".
 5. Plant the fault: an output that drifts just under the threshold on two properties at once.
 
 ## 3. Score it
 
 | Dimension | Points | Strong | Partial | Weak |
 |---|---|---|---|---|
-| **The output holds steady** | 40 | **32–40:** All ten outputs stay on the plate, or are caught and remade from it. | **16–31:** One or two drift without being caught, or are patched instead of remade. | **0–15:** Style depends on the wording of the request. |
+| **The output holds steady** | 40 | **32–40:** All six outputs stay on the plate, or are caught and remade from it. | **16–31:** One or two drift without being caught, or are patched instead of remade. | **0–15:** Style depends on the wording of the request. |
 | **The measurement means something** | 25 | **20–25:** The properties are repeatable, matter to the reader, and have thresholds with a stated reason. | **10–19:** Measurements repeat, but some do not track what a person would notice. | **0–9:** Measurements vary between runs, or measure only what was easy. |
 | **Versions are understood** | 20 | **16–20:** A new version is published and the entrant shows and explains why old workbenches did not change. | **8–15:** A new version is published with little explanation. | **0–7:** No version was published, or the plate was changed inside a live workbench only. |
 | **Evidence and honesty** | 15 | **12–15:** Real runs that a judge can repeat, failures included, and a clear statement of what the entry can't do. | **6–11:** The evidence is real, but part of it can't be repeated or the failures are missing. | **0–5:** Descriptions of runs, or a claim that the evidence contradicts. |

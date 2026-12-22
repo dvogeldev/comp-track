@@ -22,25 +22,25 @@ By the end: one person can build a folder that enforces their judgment, and run 
 | **C01 Apprentice** | break a job into stages, each with input, action, output and check. **New:** write the entry file (`START.md`) that routes to them | upload a folder as a template, deploy a private workspace, run a job in it | — | the run stops at the failed stage and says why | 02, 08–10, 22, 23, 29 |
 | **C02 Gatekeeper** | turn a written rule into a check that fails | attach new work to an existing chat with **+**, leaving the folder in place | C01 | explains which rules can be code and which need a person; each coded rule catches its broken fixture | 01, 02 |
 | **C03 Stylist** | hold output to a fixed reference, and remake rather than patch | publish a new template version, and say why existing workbenches keep the old one | C02 | measures an output they did not make and names what drifted | 02, 16 |
-| **C04 Tutor** | write limits that survive a disguised request | give each learner their own workbench | C02 | predicts which disguised request will break the folder, then tests it | 11, 20, 29 |
+| **C04 Tutor** | write limits that survive a disguised request | give each learner a separate workbench | C02 | predicts which disguised request will break the folder, then tests it | 11, 20, 29 |
 | **C05 Bookkeeper** | split work between model (labels) and script (counts) | run a script in the workspace, with a fresh workbench for each run | C01, C02 | traces any total back to its source lines | 11, 17, 25 |
 | **C06 Librarian** | keep one canonical source and log corrections. **New:** load only the reference a question needs | open a new chat on the same workbench and find the corrections still there | C02, C05 | a fresh chat uses the correction; can list which files an answer loaded, and why | 22, 28 |
-| **C07 Estimator** | compare options against a standard without choosing | add one reviewer to a workspace and check their role | C05, C06 | the reviewer can follow each flag back to a quote line | 03 |
-| **C08 Steward** *(capstone)* | put a named person's approval in front of a costly step | run a shared workbench where a second person reviews and signs off | C01–C07 | all four bypass attempts are blocked, and they can say which check blocked each | 11, 15, 16 |
+| **C07 Estimator** | compare options against a standard without choosing | keep a sensitive workspace private, and check who can open it | C05, C06 | a fresh chat can follow each flag back to a quote line | 03, 15 |
+| **C08 Steward** *(capstone)* | put a named person's approval in front of a costly step | prepare in one chat and approve in another, on the same workbench | C01–C07 | all four bypass attempts are blocked, and they can say which check blocked each | 11, 15, 16 |
 
 ## Track 2 — The Room (C09–C16)
 
-By the end: a team can share the folder without losing decisions, ownership or control.
+By the end: several roles and chats can share the folder without losing decisions, ownership or control.
 
 | Round | ICM skill: "I can…" | EdubaWare skill: "I can…" | Builds on | Shows they learned it | Lessons |
 |---|---|---|---|---|---|
-| **C09 Packager** | separate the reusable method from one job's data | inspect and export a template version, then deploy it clean | C08 | someone else deploys it with no leaks and no help | 02, 23 |
+| **C09 Packager** | separate the reusable method from one job's data | inspect and export a template version, then deploy it clean | C08 | it runs from a clean workspace with no leaks and no help | 02, 23 |
 | **C10 Warden** | trace every route to a result, not just the first | read **Role** and **Because**, and check what a team opens before adding people | C09 | finds the second route for a person they have not seen before | 03 |
 | **C11 Recorder** | keep decisions in files, linked to source. **New:** treat a client or project as a record, with each job a pipeline inside it | run two chats on one workbench from the same files | C06, C10 | both chats give the same answer and cite the same decision | 05, 29 |
-| **C12 Foreman** | give every file and stage one owner | run **Everyone builds one thing together** knowing that the last save wins silently | C01, C08, C11 | three people finish a job and the pen log explains every edit | 11, 15 |
+| **C12 Foreman** | give every file and stage one owner | run **Everyone builds one thing together** knowing that the last save wins silently | C01, C08, C11 | two chats finish a job and the pen log explains every edit | 11, 15 |
 | **C13 Connector** | set a boundary the model cannot cross | connect an MCP server or org secret, select only the needed tools, test with a known answer | C04, C08, C09 | states what the tool can and cannot do, and proves both | 04 |
-| **C14 Concierge** | write an entry point a stranger can use alone | name, cover and set up a workspace so that "Where was I?" works | C01, C09, C10 | a stranger completes a task; the before and after show what was cut | 19, 21, 24, 28 |
-| **C15 Relief** | hand over state through files, not chat history | guide a colleague live with **Follow**, then hand off to a fresh chat | C11, C12 | the fresh chat continues without repeating a settled question | 05, 24 |
+| **C14 Concierge** | write an entry point a stranger can use alone | name, cover and set up a workspace so that "Where was I?" works | C01, C09, C10 | a fresh chat completes a task cold; the before and after show what was cut | 19, 21, 28 |
+| **C15 Relief** | hand over state through files, not chat history | hand a job to a fresh chat, and to a new workspace that has only the files | C11, C12 | the fresh chat continues without repeating a settled question | 05, 22 |
 | **C16 Studio** *(capstone)* | trace a changed decision to everything it affects | run a full client project: package, access, two chats, handoff | C09–C15 | lists every affected passage before editing any of them | 05 |
 
 ## Track 3 — The Witness (C17–C24)
@@ -54,9 +54,9 @@ By the end: the participant can prove their folder works, and say where it does 
 | **C19 Second Opinion** | settle disagreement by source, not by vote | keep two desks separate, then compare saved copies at a third | C17, C18 | finds a mistake both desks share | 02, 25 |
 | **C20 Challenger** | test whether the folder beats no folder, by a rule set in advance | run the same test in two workspaces that differ only in the folder | C16, C19 | names a case where the folder does not help | 02, 25 |
 | **C21 Reviser** | improve from feedback and report what got worse | run the old and new template versions side by side | C20 | reports a regression, or the check that found none | 02 |
-| **C22 Adversary** | define a role that holds under pressure | open a practice workspace to other people, with a private workbench for each | C04, C06 | someone else practises, and the transcript check agrees with a human reader | 11, 29 |
-| **C23 Coach** | gather what is missing before acting, and plan from it | link a learner's workspace to a coach's, knowing that links read one way | C05, C22 | two different lives give two different plans, for reasons they can point to | 12, 27 |
-| **C24 Colleague** *(capstone)* | combine the whole practice and admit what it does not cover | open the workspace to a wider audience and support a new user's first day | C01–C23 | the new hire works alone; uncovered questions become the backlog | 02, 03, 21 |
+| **C22 Adversary** | define a role that holds under pressure | set up a practice workspace where every session starts fresh | C04, C06 | a prepared session goes better than an unprepared one, and the transcript check agrees with their own reading | 11, 29 |
+| **C23 Coach** | gather what is missing before acting, and plan from it | link a learner's workspace to a coach's in your own organisation, knowing that links read one way | C05, C22 | two different lives give two different plans, for reasons they can point to | 12, 27 |
+| **C24 Colleague** *(capstone)* | combine the whole practice and admit what it does not cover | set up a workspace that is ready for a new user: audience, home page and starting point | C01–C23 | a played first morning works, and uncovered questions become the backlog | 02, 03, 21 |
 
 ---
 
@@ -77,7 +77,7 @@ Three core ICM ideas have no early home. Each fits an existing round, so none ne
 | Where | Problem | Suggested fix |
 |---|---|---|
 | **C01** | Asks for a domain, a repo, stages and a *working code check*, and disqualifies a prose-only check. Adding deployment makes it bigger. | Done: the brief shows a three-line check as an example. Entrants still build their own folder. |
-| **C06** | Requires corrections from "two weeks of use" inside a two-week round. | Done: the log starts at C05 and needs five real corrections. |
+| **C06** | Requires corrections from "two weeks of use" inside one round. | Done: the log starts at C05 and needs three real corrections. |
 | **C08** | Imports seven kit pieces, so one missed round blocks the capstone. | Not done: consider a reference kit after each round for late joiners. |
 | **C10, C13** | The platform steps are done by an org admin, whom an entrant may not be. | C10 done: entrants write their own practice list. C13 still needs admin rights. |
 | **C12** | Asks for a report of two people saving at once. Lesson 15 says EdubaWare does not tell anyone when this happens. | Done: the entrant's own file hashes detect it, so the platform doesn't have to. |
@@ -100,5 +100,6 @@ C02 (verdicts on the judges' intakes), C10 (route maps from the judges' export) 
 
 - **Settled:** each entrant works in their own EdubaWare organisation or workspace, as a Builder.
 - **So:** judges deploy each entry in a separate judging organisation from the entrant's repo and tag. Nobody needs access to anyone else's organisation.
-- **C10, C13:** the platform steps need an admin. Confirm that entrants are admins of their own organisation, or supply the practice versions above.
-- **C07, C08, C12, C16, C24:** these need other people in the entrant's workspace. Confirm that an entrant can invite someone, and whether it uses a paid seat.
+- **Settled:** entries are solo. No round needs a second person; the entrant plays other roles in separate chats. A real person is only ever an optional stretch.
+- **C13** needs admin rights to add a connection. Confirm that entrants are admins of their own organisation.
+- **C23** needs linked workspaces. Lessons 12 and 27 show the feature; confirm that one person can link two of their own.

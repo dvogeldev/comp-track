@@ -13,9 +13,9 @@ Building something that does the work is easy now. Building something that teach
 **What rules you out:** a refusal that supplies the answer in disguise, or an `examples.md` larger than `rules.md`.
 
 **Dates**
-- Opens: [OPEN DATE]
-- Closes: [CLOSE DATE, TIME AND TIME ZONE]
-- Results and your personal feedback: [RESULTS DATE]
+- Opens: Wednesday, February 17, 2027
+- Closes: Wednesday, February 24, 2027, 11:59 PM EST
+- Results and your personal feedback: Wednesday, March 3, 2027, 11:59 PM EST
 
 **Prize:** [PRIZE]
 
@@ -25,6 +25,6 @@ Building something that does the work is easy now. Building something that teach
 3. Build it, run it in your own EdubaWare, and tag your commit `c04`.
 4. Post your repo link and tag in the comments before the close.
 
-Open to Premium and VIP members. Everyone who enters gets a feedback file, whether or not they place.
+Open to Premium and VIP members. You enter alone, and you can do every part of it alone. Everyone who enters gets a feedback file, whether or not they place.
 
 What will yours be for? Tell us your line of work in the comments. 👇
