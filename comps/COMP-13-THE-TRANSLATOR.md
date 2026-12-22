@@ -1,5 +1,6 @@
 ---
-title: 📦 COMP #13: THE TRANSLATOR
+title: "📦 COMP #13: THE TRANSLATOR"
+description: "Judging write-up, read of every repo, field lessons"
 comp: 13
 lesson_id: d1fa5b98df0341aab63cb8dc0900fd87
 url: https://www.skool.com/cliefnotes/classroom/7634b927?md=d1fa5b98df0341aab63cb8dc0900fd87

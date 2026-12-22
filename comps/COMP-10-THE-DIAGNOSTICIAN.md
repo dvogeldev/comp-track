@@ -1,5 +1,6 @@
 ---
-title: 📦 COMP #10: THE DIAGNOSTICIAN
+title: "📦 COMP #10: THE DIAGNOSTICIAN"
+description: "Judging write-up, what held up / what was missed"
 comp: 10
 lesson_id: 72fce8ae681748638deb3ca55a1f56b6
 url: https://www.skool.com/cliefnotes/classroom/7634b927?md=72fce8ae681748638deb3ca55a1f56b6

@@ -1,5 +1,6 @@
 ---
-title: 📦 COMP #11: THE CARTOGRAPHER
+title: "📦 COMP #11: THE CARTOGRAPHER"
+description: "How judging was done, results, field notes"
 comp: 11
 lesson_id: 56223bf1d43d45a1ae8986812ad89adf
 url: https://www.skool.com/cliefnotes/classroom/7634b927?md=56223bf1d43d45a1ae8986812ad89adf

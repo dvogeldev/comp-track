@@ -1,5 +1,6 @@
 ---
-title: 📦 COMP #18: THE PLANNER
+title: "📦 COMP #18: THE PLANNER"
+description: "Results, credits, closing write-up"
 comp: 18
 lesson_id: f771228231e643dbb205fa60804c5d5c
 url: https://www.skool.com/cliefnotes/classroom/7634b927?md=f771228231e643dbb205fa60804c5d5c

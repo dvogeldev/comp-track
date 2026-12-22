@@ -1,5 +1,6 @@
 ---
-title: 📦 COMP #16: THE SIMULATOR
+title: "📦 COMP #16: THE SIMULATOR"
+description: "Winner (Ian Titus, The Skeptical Owner) + credits"
 comp: 16
 lesson_id: 85172f4e07754e5897e95bb08117f72b
 url: https://www.skool.com/cliefnotes/classroom/7634b927?md=85172f4e07754e5897e95bb08117f72b
