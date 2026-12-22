@@ -15,13 +15,13 @@ Three tracks of eight. Each track takes the previous track's finished folder as 
 
 ## How each competition is built
 
-Every competition has the same seven parts, so the rounds can be judged the same way:
+Every competition has the same seven parts, so the rounds can be judged the same way. The Track 1 briefs also state the skills taught, the lessons to take first, a self-check and an optional stretch; Tracks 2 and 3 have not been rewritten to that shape yet.
 
 1. **The job** — the specialist the entrant builds, named for its role.
 2. **Builds on** — the earlier competition whose output it starts from.
 3. **Brief** — what the folder must do.
-4. **How it's judged** — what the judges run, play or plant. This is the rung of the ladder.
-5. **Planted trap** — a fault the judges plant that the entrant never sees.
+4. **How it's judged** — what the judges run or play. This is the rung of the ladder.
+5. **Planted trap** — a fault the judges plant that the entrant never sees. It is kept out of the briefs, in [judges/TRAPS.md](../judges/TRAPS.md).
 6. **Disqualifier** — the one failure, stated in the brief, that removes an entry from placement.
 7. **Evidence** — what gets committed so the result can be re-run.
 
@@ -46,7 +46,7 @@ Taken from what the comps and EdubaWare findings name as failures:
 
 ## Cadence and intensity
 
-Competitions run **every two weeks** (24 competitions over about 48 weeks). Each one is judged the way COMP 08–18 were: pinned clones, judging inside the folder, executed checkers, a planted trap the entrant never sees, and a named disqualifier stated in the brief. Full schedule, judging standard, and the trap and disqualifier for all 24 are in [SCHEDULE-AND-JUDGING.md](SCHEDULE-AND-JUDGING.md).
+Competitions run **every two weeks** (24 competitions over about 48 weeks). Each one is judged the way COMP 08–18 were: pinned clones, judging inside the folder, executed checkers, a planted trap the entrant never sees, and a named disqualifier stated in the brief. Full schedule, judging standard, and the disqualifier for all 24 are in [SCHEDULE-AND-JUDGING.md](SCHEDULE-AND-JUDGING.md). The traps are in [judges/TRAPS.md](../judges/TRAPS.md).
 
 ## The 24
 

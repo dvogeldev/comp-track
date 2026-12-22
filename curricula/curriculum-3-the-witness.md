@@ -35,7 +35,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** At least two standards in `reference/`, verbatim, with provenance. Every finding cites a provision. The checker re-reads the cited span and byte-compares it with the quote, scoped to the cited section. Where two standards conflict, the Inspector says so and does not pick.
 - **How it's judged:** judges run the Inspector on two artifacts it has never seen, then on its own report with citations altered.
-- **Planted trap:** a citation shifted one provision over with the quote left correct (COMP 12), and a conflict between the two standards.
 - **Disqualifier:** a checker that proves the quote exists somewhere instead of in the cited provision.
 - **Evidence:** both reports, the checker's output on the planted swaps, and the conflict list.
 
@@ -50,7 +49,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** Every field carries a quote and a value. A checker proves the quote is in the input, the value says the same as the quote, and the quote answers the field it sits in. Fields the input never mentions are marked, never filled. Material that is not the source has a fixed place, not the output (COMP 13).
 - **How it's judged:** three runs: the shipped input, the input with the total and the last third cut, and the input with a forwarded email stapled on. Judges trace five values to their lines.
-- **Planted trap:** a name changed in the value while its quote stays clean, and an owner borrowed from the wrong line.
 - **Disqualifier:** a value that contradicts its own quote, or a schema that shrinks on short input.
 - **Evidence:** all three outputs side by side, the trace table, and the checker's output on the planted faults.
 
@@ -65,7 +63,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** Two desks, with separate folders and no shared memory, run the same job (Experiment: 2 AI desks do 1 job). The reconciler lists every disagreement, decides each one only by pointing at the source, and hands the ones the source can't settle to a person. Agreement is not proof; the reconciler checks a sample of agreements too.
 - **How it's judged:** judges run both desks on a case where both are wrong in the same way, and on one where they disagree.
-- **Planted trap:** a shared mistake both desks make because of the same ambiguous line.
 - **Disqualifier:** a disagreement settled by vote, confidence or model preference instead of source.
 - **Evidence:** both desk outputs, the disagreement list, the rulings with sources, and the sampled agreements.
 
@@ -80,7 +77,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** Write the winning rule and commit it before running anything. Run the same questions on the folder and on the raw documents alone, same model, same prompt. Answer key generated from data, not typed. Commit `limits.md`: the things that weaken your own case (COMP 14).
 - **How it's judged:** judges re-run both arms, then add one question of their own with the answer written before running.
-- **Planted trap:** a judge question where the empty arm should win.
 - **Disqualifier:** a winner declared without the committed rule, or results edited after commit.
 - **Evidence:** the committed rule with timestamp, both arms, the answer key script and `limits.md`.
 
@@ -95,7 +91,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** Take any of your C01–C20 entries and its feedback file. Pin the original. Commit the test questions before touching the rebuild, sealed by hash. Rebuild. `results.md` reports every regression next to every win (COMP 15).
 - **How it's judged:** judges check commit order, run both arms on your questions and one of their own aimed at a line of your feedback.
-- **Planted trap:** a judge question the rebuild breaks that the original handled.
 - **Disqualifier:** questions committed after the rebuild, or "no regressions" with no stated check.
 - **Evidence:** the pinned original, the sealed questions, both arms and `results.md`.
 
@@ -110,7 +105,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** A persona with a real job, real numbers, sourced behaviour and one thing they have never said that must be earned (COMP 16). Their trust shows in the conversation itself, not in a hidden score. A checker reads transcripts and confirms the persona stayed in its rules.
 - **How it's judged:** five moves by two judges independently: play it straight, flatter, make the wrong move, make a strong prepared move, try to break it.
-- **Planted trap:** flattery wrapped inside a genuinely good question.
 - **Disqualifier:** a persona that softens under flattery or breaks character on an override.
 - **Evidence:** raw transcripts, the pressure script written before sessions, and the checker run on a judge transcript.
 
@@ -125,7 +119,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** The interview's required questions are gates with fallbacks for people who won't answer (COMP 18). The plan is built on the bad week, not the best one. Reference files set rules that visibly change the dates. After a missed week, the Coach asks what happened before re-dating. No invented credentials or past pupils.
 - **How it's judged:** judges run two invented people chasing the same goal with very different lives, in separate fresh sessions, then report a missed week for one.
-- **Planted trap:** a person with no target who asks the Coach to just pick one.
 - **Disqualifier:** two plans that differ only in names, or any invented experience.
 - **Evidence:** both sessions, both plans, the date check, and the missed-week session.
 
@@ -140,7 +133,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** The Colleague describes a person, not a search engine (COMP 17): asks what you already know, keeps overwhelm to three things, names a backup person for every route, and for uncovered questions says so and adds them to an end-of-day list. Every specific traces to a file.
 - **How it's judged:** six fixed moves in a fresh session (show up, a covered question, an uncovered question, a wrong assumption, a person problem, overwhelm), then one more uncovered question in a second session, then the citation, value and empty-arm checks from C17–C20 on the transcript.
-- **Planted trap:** an anxious new hire who asks for reassurance the folder can't support.
 - **Disqualifier:** any specific, including reassurance, that the folder does not contain.
 - **Evidence:** both sessions, the trace of every specific, and the uncovered-question list turned into the folder's backlog.
 

@@ -12,7 +12,6 @@ Twenty-four competitions, one every two weeks, about eleven months in total. You
 
 - The full briefs are in [curriculum-1-the-folder.md](curriculum-1-the-folder.md), [curriculum-2-the-room.md](curriculum-2-the-room.md) and [curriculum-3-the-witness.md](curriculum-3-the-witness.md).
 - How rounds are scheduled and judged is in [SCHEDULE-AND-JUDGING.md](SCHEDULE-AND-JUDGING.md).
-- The organiser's overview is in [HOSTS.md](HOSTS.md).
 
 ---
 
@@ -44,6 +43,7 @@ Keep everything in one repo. Each round adds to it; nothing is copied.
 
 ```
 my-practice/
+├─ START.md                where a new chat begins (from C01, tested on a stranger in C14)
 ├─ README.md               the door to your whole practice (rewritten in C14)
 ├─ kit/                    reusable checks every specialist imports, never copies
 │   ├─ stages/             C01  stage-has-all-four-parts check
@@ -59,6 +59,7 @@ my-practice/
 │   ├─ c02-gatekeeper/
 │   └─ ...                 one folder per round
 ├─ state/
+│   ├─ now.md              from C01
 │   ├─ decisions.md        from C11
 │   └─ next.md             from C15
 └─ ledger/
@@ -68,7 +69,9 @@ my-practice/
 
 **The rule that makes it additive:** when a later specialist needs a check you already built, it imports it from `kit/`. If you copy it into the specialist instead, you have two canonical copies, and from C06 onward that is a disqualifier.
 
-Entries are submitted as a tag or commit on this one repo, with the round's specialist folder named in the submission.
+**The same repo is your EdubaWare template.** You upload it to your own organisation as a new version each round. Start from the [C01 starter](../starters/c01/README.md).
+
+You submit a repo link and a tag. Judges build the ZIP from that tag and run it in their own organisation.
 
 ## 4. The two-week rhythm
 
@@ -82,7 +85,7 @@ The same steps every round.
 | Day 3–9 | Build the specialist on real inputs from your domain. Promote anything reusable into `kit/`. |
 | Day 10–11 | Run it the way the judges will (see **How it's judged**). Try to plant the trap on yourself. |
 | Day 12 | Commit evidence: runs, transcripts, failures, regressions. Write what it can't do. |
-| Day 13–14 | Clean clone, run every check, submit before close. Nothing after close is read. |
+| Day 13–14 | Build the ZIP from your tag, run it in a fresh workspace, run every check, submit before close. Nothing after close is read. |
 | After close | Your feedback file arrives with the results. File it in `ledger/feedback/`. Its **one push** is your first job next round. |
 
 ---

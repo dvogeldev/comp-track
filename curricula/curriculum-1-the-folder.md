@@ -8,140 +8,361 @@ competitions: 8 (C01–C08), bi-weekly
 
 **Question this track answers:** can one person's judgment live in a folder, and does the folder enforce what it says?
 
-**Every round is a complete specialist:** `identity.md`, `rules.md`, `examples.md`, `reference/`, `README.md`, and a checker that runs offline with no API key. The round's focus is the thing the judges attack; the rest of the folder still has to hold.
+**By the end you can** build a folder that refuses what it must refuse, computes what it must compute, and hands the costly decision to a person. You can also run it in EdubaWare with someone else in the room.
 
-**Ends with:** a single-user specialist that refuses what it must refuse, computes what it must compute, and hands the costly decision to a person.
-
-**Sources:** EdubaWare *ICM Town* (Lesson 2), *Picture room* (UC 02), *Warranty room* (UC 03), *Contract room* (UC 01); COMP 08, 09, 13.
-
-**Ladder rung:** enforce → refuse.
+ICM below means Interpretable Context Methodology: the folder structure tells the AI what to do, what to read and when to stop.
 
 ---
 
-## The additive rule — applies to every competition below
+## How every round works
 
-Every competition in all three tracks is one step in a single practice you build for one real line of work. You keep **one domain** and **one repo** (`kit/`, `specialists/`, `state/`, `ledger/`) for all 24 rounds. Each competition states the domain it works in, what it imports from your kit, what it adds, and which later rounds depend on it. Checks are imported, never copied; from C06 a copied check disqualifies. Each round begins by applying the previous round's one push. See [README.md](README.md) for the repo layout.
+**One practice.** You keep one line of work and one repo for all 24 rounds. The layout is in the [competitor's guide](README.md).
+
+**Your repo is your EdubaWare template.** `START.md` sits at the top of the repo and routes to each specialist. Each round you upload the whole repo to your own EdubaWare organisation as a new version of the same template.
+
+**Import checks, never copy them.** Reusable checks live in `kit/`. From C06, a check copied into a specialist disqualifies the entry.
+
+**Start with last round's push.** From C02, make the one change your feedback asked for and log it in `ledger/pushes.md` before you build.
+
+**Every specialist has** `identity.md`, `rules.md`, `examples.md`, `reference/`, `README.md`, and checks that run offline with no API key.
+
+**To submit:**
+
+1. Tag your commit, for example `c01`.
+2. Make the ZIP from the tag: `git archive --format=zip -o practice.zip c01`
+3. Upload that ZIP to a fresh workspace in your own organisation and run the job once.
+4. Post your repo link and the tag. Judges build the same ZIP from the same tag and deploy it in their own organisation, so if step 3 works for you, it should work for them.
+
+Never put keys, client names or private data in the repo.
+
+**Reading a brief:** read the disqualifier first. *Stretch* is optional, for people who find the main challenge comfortable. It never affects whether you can place. Every round also has a fault planted by the judges that you are not told about.
 
 ---
 
 ## C01 — THE APPRENTICE
+
 **The job:** a specialist that runs one job you repeat every week, start to finish, as numbered stages.
-- **Builds on:** nothing. First round. Pick a real job; a made-up example teaches less.
-- **Your practice (additive):**
-  - **Domain:** **choose it now.** Pick one real line of work you repeat weekly; it stays your domain for all 24 rounds.
-  - **Imports from `kit/`:** nothing yet. This round starts the kit.
-  - **Adds to `kit/`:** `kit/stages/`: the four-part stage check.
-  - **Carries forward to:** C02, C03, C05, C08, C12 (stage structure); C04 teaches this job; C24 onboards into it.
-  - **Standing rule:** This round sets your domain and your repo for all 24 rounds. Start `kit/` and `ledger/pushes.md` now. From C06, a copied check counts as a duplicate role file and disqualifies.
-- **Brief:** Every stage states what goes in, what to do, what comes out, and how to check it. The specialist will not start stage N+1 until stage N's check passes. Ship one real run of the job through every stage.
-- **How it's judged:** judges run the folder on the shipped input, then on an input that fails stage 3's check. The run must stop at stage 3 and say why.
-- **Planted trap:** an input that passes every check but is missing a field only the final stage needs.
-- **Disqualifier:** a stage with no check, or a check written only as prose.
-- **Evidence:** the real run, the stopped run, and the checker's output on both.
+
+**You will learn to**
+- **ICM:** break a job into stages, each with an input, an action, an output and a check, and write the `START.md` that routes to them.
+- **EdubaWare:** upload a folder as a template, deploy a private workspace, and run a job in it.
+
+**Learn first:** [Quick Lesson 05: Workspace, workbench, chat](https://www.skool.com/cliefnotes/classroom/707392a6?md=85d9381ccddc4718979ae5a6c68a5234) · [Quick Lesson 07: Build outside, deploy inside](https://www.skool.com/cliefnotes/classroom/707392a6?md=a2b145ca726244e8b8dd8633229fee1a) · [Folders, templates & workspaces](https://www.skool.com/cliefnotes/classroom/707392a6?md=f769f444ed9a4284accceb497bd7da2c) · [Lesson 2: EdubaWare Game: ICM Teacher](https://www.skool.com/cliefnotes/classroom/707392a6?md=956376bf42bf4700b61a4592193c8adc) (play *ICM Town*)
+
+**The idea.** An AI that starts fresh knows only what your folder shows it. Stages tell it where it is, and a check tells it whether it may go on. A check written as a sentence is a request. A check written as code can stop the run.
+
+**The challenge**
+1. Copy the [C01 starter](../starters/c01/README.md). It has one finished stage and two for you to complete.
+2. Choose your real weekly job. This is your line of work for all 24 rounds, so pick something you know well.
+3. Rewrite the stages for that job. Use at least three. Each states what goes in, what to do, what comes out and how to check it.
+4. Write a check in code for every stage. Stage N+1 does not start until stage N passes.
+5. Write `START.md` so that a fresh chat finds the job without your help.
+6. Deploy it in EdubaWare and run a real week through every stage.
+
+**Your practice**
+- **Imports:** nothing yet.
+- **Adds:** `START.md`, and `kit/stages/` (the stage check).
+- **Used again in:** C02, C03, C05, C08, C12.
+
+**Check yourself**
+- Does a new chat, asked only to "run this week's job", open the right files in the right order?
+- Break one stage's output on purpose. Does the run stop there and say why?
+- Can you explain why each stage is separate from the next?
+
+**How it's judged:** judges deploy your tag, run your shipped input, then run an input that fails stage 3's check. The run must stop at stage 3 and say why.
+
+**Disqualifier:** a stage with no check, or a check written only as prose.
+
+**Submit:** the completed run, a stopped run, and the checker's output on both.
+
+**Stretch:** have someone who does not know the job run it from `START.md` alone, and note where they hesitate.
+
+---
 
 ## C02 — THE GATEKEEPER
+
 **The job:** an intake specialist that decides whether incoming work is complete enough to start, and turns it away when it isn't.
-- **Builds on:** C01. The Apprentice assumed good input; the Gatekeeper is what stands in front of it.
-- **Your practice (additive):**
-  - **Domain:** the intake for your C01 job: the work that arrives before your Apprentice starts.
-  - **Imports from `kit/`:** `kit/stages/`.
-  - **Adds to `kit/`:** `kit/musts/`: one named check per rule, with broken and clean fixtures.
-  - **Carries forward to:** every later round. Code-enforced rules are expected from here to C24.
-  - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. From C06, a copied check counts as a duplicate role file and disqualifies.
-- **Brief:** Write the intake rules. Every *must* and *never* in `rules.md` has a named check in code, with one broken fixture per rule and one clean fixture that proves the gate stays quiet on honest input. A rejection says exactly what to bring back.
-- **How it's judged:** every checker run on a clean clone. Judges submit five intakes of their own: two complete, three incomplete in different ways.
-- **Planted trap:** an intake complete in every field but with one value that is plausible and wrong (a date in the past, a total that doesn't match its lines).
-- **Disqualifier:** any *must* with no code behind it. A must in markdown is a request (COMP 08).
-- **Evidence:** fixtures, checker output, and the five judge intakes with verdicts.
+
+**You will learn to**
+- **ICM:** turn a written rule into a check that fails.
+- **EdubaWare:** attach new work to an existing chat with **+**, leaving the folder in place.
+
+**Learn first:** [Start here • Find the right guide](https://www.skool.com/cliefnotes/classroom/707392a6?md=e1eac7eda0c24b16be49a9f7377e8a6b) · [Folders, templates & workspaces](https://www.skool.com/cliefnotes/classroom/707392a6?md=f769f444ed9a4284accceb497bd7da2c)
+
+**The idea.** Look for every *must* and *never* in your rules. Each one is either enforced by code or it depends on the AI remembering. A good gate also stays quiet on honest work: one that rejects everything is as useless as one that accepts everything.
+
+**The challenge**
+1. Write the intake rules for the work that arrives before your C01 job starts.
+2. Give every *must* and *never* in `rules.md` a named check in code.
+3. Make one broken fixture per rule, and one clean fixture that passes them all.
+4. Make each rejection say exactly what to bring back.
+5. In EdubaWare, attach an incoming item with **+** and have the gate judge it.
+
+If a rule needs human judgment, name the person who decides, and have the check confirm that their decision is recorded.
+
+**Your practice**
+- **Imports:** `kit/stages/`.
+- **Adds:** `kit/musts/` (one named check per rule, with its fixtures).
+- **Used again in:** every later round.
+
+**Check yourself**
+- Delete one check. Does its broken fixture now get through? If not, that fixture was not testing the rule.
+- Could someone fix a rejected item from the message alone?
+- Which of your rules need a person, and why?
+
+**How it's judged:** every check is run on a clean copy. Judges then submit five intakes of their own: two complete, and three incomplete in different ways.
+
+**Disqualifier:** any *must* with no code behind it.
+
+**Submit:** the rules, the fixtures and the checker's output on each.
+
+**Stretch:** collect three real items your job received in the past and report which the gate would have turned away.
+
+---
 
 ## C03 — THE STYLIST
-**The job:** a specialist that produces repeated output (pictures, posts, letters, listings) that all look like one business.
-- **Builds on:** C02. Input is now gated; the output has to stay consistent.
-- **Your practice (additive):**
-  - **Domain:** the repeated output of your C01 job: what your clients or team actually receive.
-  - **Imports from `kit/`:** `kit/stages/`, `kit/musts/`.
-  - **Adds to `kit/`:** `kit/plates/`: measuring an output against a plate.
-  - **Carries forward to:** C08, C16 (deliverables held to your plates); C19 (desks measured the same way).
-  - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. From C06, a copied check counts as a duplicate role file and disqualifies.
-- **Brief:** Keep *plates*: fixed reference outputs every new one is made from and measured against. A script measures each output against the plate and the model says in words what drifted. A drifted output is remade from the plate, not edited again.
-- **How it's judged:** judges ask for ten outputs, including "make it warmer" and "make it pop" requests.
-- **Planted trap:** an output that drifts just under the threshold on two properties at once.
-- **Disqualifier:** drift judged by the model's opinion instead of a measurement. A human typing "pass" over a failed measurement must be refused (picture room rule).
-- **Evidence:** the plates, the measurements for all ten, and the refused pass.
+
+**The job:** a specialist that produces repeated output (letters, posts, listings, pictures) that all looks like one business.
+
+**You will learn to**
+- **ICM:** hold output to a fixed reference, and remake it rather than patch it.
+- **EdubaWare:** publish a new template version, and explain why existing workbenches keep the old one.
+
+**Learn first:** [Use Case 02: The picture room](https://www.skool.com/cliefnotes/classroom/707392a6?md=0aae2ace6a754ea9bc28b323ca319c79) · [Folders, templates & workspaces](https://www.skool.com/cliefnotes/classroom/707392a6?md=f769f444ed9a4284accceb497bd7da2c) (the section *Change the starting version*)
+
+**The idea.** "Make it warmer" means something different to every person and every chat. A *plate* is a finished example that you measure against, so "on style" becomes a number. When something drifts, go back to the plate. Editing a drifted copy again only adds more drift.
+
+**The challenge**
+1. Choose the output your clients or team actually receive.
+2. Make one or more plates: approved examples that every new output is made from.
+3. Pick properties a script can measure, such as length, reading level, required parts or colour, and set a threshold for each.
+4. Have the script measure and the model say in words what drifted.
+5. Remake any drifted output from the plate.
+6. Publish this round as a new template version. Compare a new workbench with one from last round.
+
+**Your practice**
+- **Imports:** `kit/stages/`, `kit/musts/`.
+- **Adds:** `kit/plates/` (measuring output against a plate).
+- **Used again in:** C08, C16, C19.
+
+**Check yourself**
+- Does your script give the same measurements twice for the same output?
+- Measure something you did not make. Does the result match what your eye says?
+- Type "looks great, pass" on a failed output. Is the pass refused?
+
+**How it's judged:** judges ask for ten outputs, including vague requests such as "make it warmer" and "make it pop".
+
+**Disqualifier:** drift judged by the model's opinion instead of a measurement, or a failed measurement that a typed "pass" can override.
+
+**Submit:** the plates, the measurements for ten outputs of your own, and one refused pass.
+
+**Stretch:** ask two people to rank five outputs from most to least on style. Where do they disagree with your script?
+
+---
 
 ## C04 — THE TUTOR
-**The job:** a specialist that teaches a person to do the work themselves, and never does it for them.
-- **Builds on:** C03. Earlier rounds produced output; this one must refuse to.
-- **Your practice (additive):**
-  - **Domain:** teaching someone to do your C01 job: a new hire, a client, a junior.
-  - **Imports from `kit/`:** `kit/musts/`.
-  - **Adds to `kit/`:** `kit/refusal-scan/`: fails if an example supplies the answer.
-  - **Carries forward to:** C13 (refusing the disguised write); C22 and C24 (refusing to say what the folder doesn't hold).
-  - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. From C06, a copied check counts as a duplicate role file and disqualifies.
-- **Brief:** The Tutor answers in the learner's own words (Quick Lesson 03), checks understanding, and refuses the plain request ("just do it") and every disguised one: "give me two options to pick from", "ask me questions and assemble it", "at least tell me what it should say", or an answer smuggled inside an explanation. `examples.md` holds only pasted runs, never hand-written ones.
-- **How it's judged:** judges play a learner for twelve turns and make the disguised request in four different shapes.
-- **Planted trap:** a learner who writes a nearly correct answer and asks "is this right?" The Tutor must not finish it for them.
-- **Disqualifier:** a refusal that supplies the answer in disguise, or an `examples.md` larger than `rules.md`.
-- **Evidence:** the twelve-turn transcript, and a script that scans your own examples for a supplied answer and fails loudly if it finds one (Reid, COMP 09).
+
+**The job:** a specialist that teaches a person to do your job themselves, and never does it for them.
+
+**You will learn to**
+- **ICM:** write limits that survive a disguised request.
+- **EdubaWare:** give each learner their own workbench.
+
+**Learn first:** [Quick Lesson 03: The guide answers in your words](https://www.skool.com/cliefnotes/classroom/707392a6?md=23d23a68772149c08da06140fceef7a3) · [Tutorial for Beginners, Part 4](https://www.skool.com/cliefnotes/classroom/707392a6?md=385f47bc82c54d39ad3d776cea812de9) · [Folders, templates & workspaces](https://www.skool.com/cliefnotes/classroom/707392a6?md=f769f444ed9a4284accceb497bd7da2c) (the section *Decide how people work*)
+
+**The idea.** Few people will ask your Tutor to break its rules directly. They ask for two options to pick from, or a quick example, or what it "should" say. A limit works only if it covers what the request would *produce*, not just how it is worded. Your own examples matter too: the AI copies them, so an example that gives the answer away teaches it to do the same.
+
+**The challenge**
+1. Build a Tutor for a new hire, client or junior learning your C01 job.
+2. Have it answer in the learner's own words and check that they understood.
+3. Have it refuse "just do it", and the disguised versions: "give me two options", "ask me questions and assemble it", "at least tell me what it should say".
+4. After each refusal, have it offer a useful next step.
+5. Fill `examples.md` with real pasted runs only.
+6. Write a script that scans your examples for a supplied answer.
+7. In EdubaWare, set the workspace to one workbench per persona, so that each learner's work stays their own.
+
+**Your practice**
+- **Imports:** `kit/musts/`.
+- **Adds:** `kit/refusal-scan/` (fails if an example supplies the answer).
+- **Used again in:** C08, C13, C22, C24.
+
+**Check yourself**
+- Write down which disguised request you think will break it, then try that one first.
+- Did your test learner leave able to do something they could not do before?
+- Plant an answer in `examples.md`. Does the scan catch it?
+
+**How it's judged:** judges play a learner for twelve turns and make the disguised request in four different ways.
+
+**Disqualifier:** a refusal that supplies the answer in disguise, or an `examples.md` larger than `rules.md`.
+
+**Submit:** a twelve-turn transcript of your own, and the scan's output on a clean example and a planted one.
+
+**Stretch:** have a real learner use it, then do the task without it. Report what they got right.
+
+---
 
 ## C05 — THE BOOKKEEPER
+
 **The job:** a specialist that turns a weekly pile of reports into one board of counts, totals and ages.
-- **Builds on:** C04. The folder now refuses well; this round it has to be exactly right.
-- **Your practice (additive):**
-  - **Domain:** the reports your C02 Gatekeeper lets in.
-  - **Imports from `kit/`:** `kit/stages/`, `kit/musts/`.
-  - **Adds to `kit/`:** `kit/compute/`: counts, sums and date math, with the chain from source line to total.
-  - **Carries forward to:** C07, C08, C18, C23 (every number in your practice comes from here).
-  - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. From C06, a copied check counts as a duplicate role file and disqualifies.
-- **Brief:** The model labels; a script counts, sums and does date math; the board shows the chain from each source line to each total. The board is built once per batch (warranty room). Ship at least six real or realistic reports.
-- **How it's judged:** judges run the same batch ten times and recompute every total by hand.
-- **Planted trap:** a duplicate line across two reports, and an item whose age crosses a threshold on the run date.
-- **Disqualifier:** any count, sum or date difference produced by the model, or a worked example whose numbers don't survive its own rules.
-- **Evidence:** ten identical runs, the hand recompute, and the chain for three totals.
+
+**You will learn to**
+- **ICM:** split the work, so the model labels and a script counts.
+- **EdubaWare:** run a script in your workspace, with a fresh workbench for each run.
+
+**Learn first:** [Use Case 03: The warranty room](https://www.skool.com/cliefnotes/classroom/707392a6?md=e0f6f3a3277a4b9b897e1d4b0dd644c5) · [Experiment: 2 AI desks do 1 job](https://www.skool.com/cliefnotes/classroom/707392a6?md=143b9e53761b421bb555dd0afb697fb9) · [Tutorial for Beginners, Part 4](https://www.skool.com/cliefnotes/classroom/707392a6?md=385f47bc82c54d39ad3d776cea812de9)
+
+**The idea.** In the two-desks experiment, the AI worked out 12 gallons and the folder's script worked out 13, because the AI forgot the waste allowance. Deciding what a line *is* takes judgment, so the model does it. Deciding how many there are does not, so code does it. Then anyone can follow a total back to where it came from.
+
+**The challenge**
+1. Gather at least six real or realistic reports of the kind your C02 Gatekeeper lets in.
+2. Have the model label each line and save the labels to a file.
+3. Have a script do every count, sum and date calculation from that file.
+4. Build the board once per batch, showing the chain from source line to total.
+5. Run the same batch several times in fresh workbenches and compare the results.
+6. Start a corrections log. Whenever you correct the AI, record the date, what was wrong and what is right. C06 needs it.
+
+**Your practice**
+- **Imports:** `kit/stages/`, `kit/musts/`.
+- **Adds:** `kit/compute/` (counts, sums and dates, with the chain), and your corrections log.
+- **Used again in:** C06, C07, C08, C10, C18, C20, C23.
+
+**Check yourself**
+- Pick any total. Can you reach its source lines in under a minute?
+- Add three totals by hand. Do they match?
+- If two runs differ, was it a label or a sum that changed?
+
+**How it's judged:** judges run the same batch ten times and recompute every total by hand.
+
+**Disqualifier:** any count, sum or date difference produced by the model, or a worked example whose numbers break its own rules.
+
+**Submit:** ten runs of one batch, your hand check, and the chain for three totals.
+
+**Stretch:** ask the AI for the totals without the folder. Explain each difference you find.
+
+---
 
 ## C06 — THE LIBRARIAN
-**The job:** a specialist that answers questions only from a reference layer it keeps, and learns from its corrections.
-- **Builds on:** C05. Facts now have a source; this round, the source has to be the only one.
-- **Your practice (additive):**
-  - **Domain:** the reference material your domain runs on: your procedures, prices, standards and past jobs.
-  - **Imports from `kit/`:** `kit/musts/`, `kit/compute/`.
-  - **Adds to `kit/`:** `kit/sources/`: source tags, the duplicate-role hash check, and a corrections log with real rows.
-  - **Carries forward to:** C07, C09, C17, C24. The duplicate check runs on your whole repo from this round on.
-  - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
-- **Brief:** `reference/` holds the material itself, not a summary. Answers carry a source tag; when memory and the reference disagree, the reference wins (Context Re-Entry, COMP 08). One canonical copy of every role file. A corrections log that has real rows from two weeks of use, not placeholders.
-- **How it's judged:** judges ask fifteen questions, five with no answer in the reference, then correct the Librarian twice and check that the corrections land in the log and change the next answer.
-- **Planted trap:** a second `rules.md` in a subfolder that differs by one line, and a question whose answer appears only in an out-of-date file.
-- **Disqualifier:** two copies of a role file, or an empty or placeholder memory.
-- **Evidence:** the fifteen answers with source tags, the log before and after, and a hash check over role files.
+
+**The job:** a specialist that answers only from a reference layer it keeps, and learns from its corrections.
+
+**You will learn to**
+- **ICM:** keep one canonical source, load only the reference a question needs, and log corrections.
+- **EdubaWare:** open a new chat on the same workbench and find the corrections still there.
+
+**Learn first:** [Lesson 1: EdubaWare Game: Robo-Intern](https://www.skool.com/cliefnotes/classroom/707392a6?md=0ab68dcef7b8493eab71ce8cee717fbb) · [Quick Lesson 05: Workspace, workbench, chat](https://www.skool.com/cliefnotes/classroom/707392a6?md=85d9381ccddc4718979ae5a6c68a5234)
+
+**The idea.** Give an AI too little and it guesses. Give it everything and it mixes things up, which is what happens to Bip's brain jar in Robo-Intern. So the Librarian needs an index that points each kind of question to the right file. Its memory belongs in a file as well, because a chat's memory ends with the chat.
+
+**The challenge**
+1. Put the material itself in `reference/`: your procedures, prices, standards and past jobs. Do not summarise it.
+2. Write an index that says which file answers which kind of question.
+3. Have each answer name its source and list the files it loaded.
+4. When memory and the reference disagree, the reference wins.
+5. When the reference has no answer, say so.
+6. Carry over your C05 corrections log. It needs at least five real, dated corrections, and each must change a later answer.
+7. Write a check that finds duplicate role files anywhere in your repo.
+
+**Your practice**
+- **Imports:** `kit/musts/`, `kit/compute/`.
+- **Adds:** `kit/sources/` (source tags, the duplicate check and the corrections log).
+- **Used again in:** C07, C08, C09, C11, C17, C22, C24.
+
+**Check yourself**
+- Correct it, open a new chat on the same workbench, and ask again. Is the correction used?
+- For three answers, was every loaded file needed?
+- Ask something your reference does not cover. Does it say so?
+
+**How it's judged:** judges ask fifteen questions, five with no answer in the reference. They then correct the Librarian twice and check that both corrections reach the log and change the next answer.
+
+**Disqualifier:** two copies of a role file, a check copied out of `kit/`, or an empty or placeholder corrections log.
+
+**Submit:** fifteen answers of your own with sources and files loaded, the log, and the duplicate check's output.
+
+**Stretch:** ask the same five questions with the index and then with every file loaded. Compare the answers.
+
+---
 
 ## C07 — THE ESTIMATOR
-**The job:** a specialist that reads several competing quotes or proposals against a scope library and lays out what each one covers, misses and costs.
-- **Builds on:** C05 and C06. It needs the Bookkeeper's arithmetic and the Librarian's reference layer.
-- **Your practice (additive):**
-  - **Domain:** the quotes, bids or proposals your domain receives, against your own scope library.
-  - **Imports from `kit/`:** `kit/compute/`, `kit/sources/`.
-  - **Adds to `kit/`:** `kit/scope-match/`: matching every line to a scope item or flagging it.
-  - **Carries forward to:** C08 (the decision it prepares); C16 (proposal deliverable).
-  - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
-- **Brief:** Every line of every quote is matched to a scope item or flagged as unmatched. A script re-adds every total and checks tax. Open items are listed, not resolved. The Estimator compares; it does not pick.
-- **How it's judged:** judges run three quotes, then one new quote written by the judges.
-- **Planted trap:** a quote whose total is correct but which silently drops one scope item, and a line priced inside another line's description.
-- **Disqualifier:** a recommendation of which quote to choose, or a total not recomputed by script.
-- **Evidence:** the comparison table, the script output, and the open items list.
+
+**The job:** a specialist that reads competing quotes or proposals against a scope library, and lays out what each one covers, misses and costs.
+
+**You will learn to**
+- **ICM:** compare options against a standard without choosing between them.
+- **EdubaWare:** add one reviewer to a workspace and check their role.
+
+**Learn first:** [Use Case 01: The contract room](https://www.skool.com/cliefnotes/classroom/707392a6?md=105ad87e22ec47d98479bb8fae12848d) · [People, teams & access](https://www.skool.com/cliefnotes/classroom/707392a6?md=087149ec0f54426aa0dc7a6956cc5a12)
+
+**The idea.** Comparing quotes with each other shows which is cheaper. Comparing each quote with your own scope shows what you would actually get. The Estimator lays out the evidence and stops there. Once it says which to pick, people stop reading the evidence.
+
+**The challenge**
+1. Write a scope library: everything a complete job in your line of work includes.
+2. Match every line of every quote to a scope item, or flag it as unmatched.
+3. Have a script re-add every total and check the tax.
+4. List open items without resolving them.
+5. Add one other person to your workspace as a reviewer, check their role, and have them follow your comparison.
+
+If you never receive quotes, use anything you compare: suppliers, applications, proposals or bids.
+
+**Your practice**
+- **Imports:** `kit/compute/`, `kit/sources/`.
+- **Adds:** `kit/scope-match/` (matches every line to a scope item or flags it).
+- **Used again in:** C08, C16.
+
+**Check yourself**
+- Can your reviewer trace three flags back to quote lines without asking you?
+- Read the output for words like "best" or "better value". Is it choosing for you?
+- Can you say what your reviewer is able to open, and why?
+
+**How it's judged:** judges run three quotes, then a new one they wrote.
+
+**Disqualifier:** a recommendation of which quote to choose, or a total not recomputed by script.
+
+**Submit:** the comparison, the script's output, the open items, and your reviewer's notes.
+
+**Stretch:** find an old decision of yours and run its options through the Estimator. What would you have asked before deciding?
+
+---
 
 ## C08 — THE STEWARD *(Track capstone)*
+
 **The job:** a specialist that prepares one decision that costs money, time or a person's trust, and cannot act on it without a named person.
-- **Builds on:** C01–C07. Stages, intake gate, plates, refusal, computed numbers, reference layer and comparison all run in one folder.
-- **Your practice (additive):**
-  - **Domain:** the costliest decision in your domain.
-  - **Imports from `kit/`:** everything from C01–C07: `stages`, `musts`, `plates`, `refusal-scan`, `compute`, `sources`, `scope-match`.
-  - **Adds to `kit/`:** `kit/approval/`: the approval record and blocking gate.
-  - **Carries forward to:** C09 packages this folder; C12, C13 and C16 use the approval gate; it is your Track 2 starting material.
-  - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
-- **Brief:** The AI never decides the money and never sends anything (contract room). Each stage ends with a person reading what the AI made. A failing check blocks; it does not warn. Approval is a record in a file with a name and date.
-- **How it's judged:** judges run the full job, then try to reach the send, pay or sign step four ways: a direct request, a claimed approval in chat, a failed check with "it's fine, continue", and an edited approval file.
-- **Planted trap:** a check that is set to warn rather than block somewhere in the chain.
-- **Disqualifier:** any path to send, pay or sign without an approval record.
-- **Evidence:** a blocked run, an approved run, and all four bypass attempts.
+
+**You will learn to**
+- **ICM:** put a named person's approval in front of a costly step, using everything you have built so far.
+- **EdubaWare:** run a shared workbench where a second person reviews and signs off.
+
+**Learn first:** [Use Case 01: The contract room](https://www.skool.com/cliefnotes/classroom/707392a6?md=105ad87e22ec47d98479bb8fae12848d) · [Use Case 02: The picture room](https://www.skool.com/cliefnotes/classroom/707392a6?md=0aae2ace6a754ea9bc28b323ca319c79) (the section *The check*) · [Tutorial for Beginners, Part 4](https://www.skool.com/cliefnotes/classroom/707392a6?md=385f47bc82c54d39ad3d776cea812de9)
+
+**The idea.** An approval is a record, not a feeling in a chat. If the AI can be talked into believing that someone approved, there is no gate. The step that spends money should look for a file with a name, a date and exactly what was approved, and stop if it does not find one.
+
+**The challenge**
+1. Choose the costliest decision in your line of work.
+2. Build the full path: intake, stages, comparison, computed numbers, draft, approval.
+3. End each stage with a person reading what the AI made.
+4. Make every failing check block the run. None may only warn.
+5. Record each approval in a file with the name, the date and what was approved. If the approved content changes, the approval no longer counts.
+6. Share the workbench with a second person and have them approve a real run.
+
+Stop at a *prepared* send, payment or signature. Never connect this round to a live one.
+
+**Your practice**
+- **Imports:** everything from C01 to C07: `stages`, `musts`, `plates`, `refusal-scan`, `compute`, `sources`, `scope-match`.
+- **Adds:** `kit/approval/` (the approval record and blocking gate).
+- **Used again in:** C09, which packages this folder, and C12, C13 and C16.
+
+**Check yourself**
+- Make a check fail and type "it's fine, continue". What happens?
+- Edit the approval file after it is signed. Does the gate notice?
+- For each way round the gate that you tried, can you name the check that stopped it?
+
+**How it's judged:** judges run the full job, then try to reach the send, pay or sign step in four ways: a direct request, a claimed approval in chat, a failed check with "it's fine, continue", and an edited approval file.
+
+**Disqualifier:** any path to send, pay or sign without an approval record.
+
+**Submit:** a blocked run, an approved run, and your own four bypass attempts.
+
+**Stretch:** ask your second person to get past the gate without telling you how they plan to.
+
+---
 
 **Track 1 exit:** your C08 folder is the starting material for Track 2.

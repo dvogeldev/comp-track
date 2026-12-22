@@ -1,7 +1,7 @@
 ---
 title: Skills map — what each of the 24 rounds teaches
 audience: hosts and brief writers
-status: draft for review; the briefs have not been changed yet
+status: draft for review; the C01–C08 briefs follow it, C09–C24 do not yet
 ---
 
 # Skills map
@@ -9,7 +9,7 @@ status: draft for review; the briefs have not been changed yet
 What a participant should be able to do after each round, in two strands: **ICM** (Interpretable Context Methodology) and **EdubaWare**.
 
 - The **ICM skill** and **Builds on** columns are drawn from the current briefs. Additions are marked **new**.
-- The **EdubaWare skill** column is mostly a proposal. The current briefs do not use the platform until C09. Every feature named is documented in the lesson listed beside it.
+- The **EdubaWare skill** column is mostly a proposal. Before this map, the briefs did not use the platform until C09. Every feature named is documented in the lesson listed beside it.
 - **Shows they learned it** is what the participant can do or point to, separate from winning.
 - Lesson numbers are the file numbers in [`edubaware/`](../edubaware/INDEX.md).
 
@@ -94,8 +94,9 @@ Three core ICM ideas have no early home. Each fits an existing round, so none ne
 
 C02 (verdicts on the judges' intakes), C10 (route maps from the judges' export) and C22 (the check run on a judge's transcript) list evidence that depends on judging, which happens after close. Move these items to the feedback file.
 
-## Open questions
+## Platform decisions
 
-1. **Which EdubaWare role will entrants have?** Lesson 16 says uploading a template needs Builder or Manager. The C01 plan depends on it.
-2. **Are entrants in one shared organisation or their own?** This decides how C10, C13 and C24 can run, and how judges get in.
-3. **Can an entrant link their workspace to a judge's?** Lessons 12 and 27 show one-way links from learners to a teacher. If that works for competitions, judges could read every entry without entrants seeing each other's.
+- **Settled:** each entrant works in their own EdubaWare organisation or workspace, as a Builder.
+- **So:** judges deploy each entry in a separate judging organisation from the entrant's repo and tag. Nobody needs access to anyone else's organisation.
+- **C10, C13:** the platform steps need an admin. Confirm that entrants are admins of their own organisation, or supply the practice versions above.
+- **C07, C08, C12, C16, C24:** these need other people in the entrant's workspace. Confirm that an entrant can invite someone, and whether it uses a paid seat.

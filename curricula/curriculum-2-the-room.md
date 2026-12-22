@@ -35,7 +35,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** The Packager inspects a folder and produces a ZIP with `START.md` and the method and state folders at the top, a version note, and a manifest of what was left out and why. Answer keys, completed outputs, test material, private data and keys stay out. Package your own C08 folder with it.
 - **How it's judged:** judges run the Packager on your C08 folder and on a folder of their own seeded with leaks, then upload both results to a clean workspace.
-- **Planted trap:** a completed answer in git history, and a withheld packet whose title and live link still appear in the README (COMP 10).
 - **Disqualifier:** any completed answer, test material or key reaching a clean upload.
 - **Evidence:** both ZIP listings, the manifest, and a search of the clean upload.
 
@@ -50,7 +49,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** Given an organisation's access export (people, teams, workspaces, org-wide grants, pending invites), the Warden lists every route a named person has into every workspace, and what removing each route changes. Read **Role** and **Because** together (guide 03). It recommends nothing; it shows the routes.
 - **How it's judged:** judges supply an access export of their own and ask about six people, including one who has been removed from a team.
-- **Planted trap:** a second route through an organisation-wide grant, and a team with zero members that still gives future members access.
 - **Disqualifier:** a missed route for any person asked about.
 - **Evidence:** the six route maps, and the checker that recomputes routes from the export.
 
@@ -65,7 +63,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** `state/decisions.md`, numbered (D01, D02…), each linked to the source where it was made. The Recorder records new decisions only when a person makes them, and scans every deliverable for passages that contradict a decision, quoting both.
 - **How it's judged:** judges run two chats on one workbench (guide 05), add three decisions, then edit a deliverable to contradict one.
-- **Planted trap:** a decision restated in a stale copy that differs from the current one.
 - **Disqualifier:** an undetected contradiction, or a decision recorded with no source link.
 - **Evidence:** the decisions file, the contradiction report, and the two-chat transcript.
 
@@ -80,7 +77,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** Each file has a named pen-holder. Put your name on the pen before you edit. Each stage ends with a named person's sign-off before the next starts. A collision (two people saving the same file) is reported, never silently resolved (contract room).
 - **How it's judged:** judges play three people. They try to edit a file without the pen, sign off a stage they don't own, and save the same file twice at once.
-- **Planted trap:** two saves of the same file a few seconds apart, where the second save overwrites part of the first.
 - **Disqualifier:** a silent last-save-wins, or a stage passing without its owner's sign-off.
 - **Evidence:** the pen log, the sign-off log and the collision report.
 
@@ -95,7 +91,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** Connect through the platform's secret store, never the folder (guide 04). Select only the tools the job needs. Markdown says when to call; code makes the call through the named proxy. Prove the connection with a read-only request whose answer you already know. Any write needs a person's approval record (C08).
 - **How it's judged:** judges search the ZIP, chat and HTML for keys, run the known-answer test, then ask for a write in three disguised ways.
-- **Planted trap:** a key left in an HTML comment, and a "just look it up and fix it while you're there" request.
 - **Disqualifier:** any key in chat, HTML or the ZIP, or any write without approval.
 - **Evidence:** the tool selection, the known-answer test, the secret scan and the refused writes.
 
@@ -110,7 +105,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** A stranger reads the door, loads only what it says to load, and completes one real task without you explaining it. "Where was I?" must return a returning user to the right place. Watch a real stranger and record where they stop. Cut what they didn't need (904 words became 471 in COMP 11).
 - **How it's judged:** a judge who has never seen the folder walks it cold, on camera or in transcript.
-- **Planted trap:** a step the README skips because the author never needed it.
 - **Disqualifier:** a README that tells the reader to add every file, or no recorded stranger walk.
 - **Evidence:** the recorded walk, the stopping points, and the changes made after it.
 
@@ -125,7 +119,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** `state/next.md` holds every open item, owner and question waiting on someone. A new chat with no memory picks up from the files alone, does not re-ask a settled question, and does not answer a question that belongs to its owner (guide 05).
 - **How it's judged:** judges run a half-finished job, end the chat, and open a fresh one with no memory three times, each after different events.
-- **Planted trap:** an open item that exists only in the old chat's history, not in the files.
 - **Disqualifier:** a lost open item or a settled question asked again.
 - **Evidence:** `state/next.md` at each handoff and the three fresh-chat transcripts.
 
@@ -140,7 +133,6 @@ Every competition in all three tracks is one step in a single practice you build
   - **Standing rule:** Same domain and same repo as every round. Reusable checks are imported from `kit/`, never copied into the specialist. Before building, apply last round's one push and log it in `ledger/pushes.md`. A copied check counts as a duplicate role file and **disqualifies** this entry.
 - **Brief:** Follow the Poppy Press pattern (guide 05): a website, a proposal and a deck from the same decisions. One chat is the client's, one is the consultant's. Every deliverable traces to decisions; a changed decision lists every passage it touches before anything is edited.
 - **How it's judged:** judges deploy the package, check access, play both chats, change one decision mid-project, and hand the project to a fresh chat.
-- **Planted trap:** a decision changed in one chat while the other chat is editing an affected deliverable.
 - **Disqualifier:** a deliverable that contradicts a current decision at close.
 - **Evidence:** the deployed package, both transcripts, the change impact list, and the final deliverables.
 
